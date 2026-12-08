@@ -1,12 +1,18 @@
 # PROYECTO 10 — SISTEMA DE REGISTRO DE PACIENTES
 
-**Universidad Mayor de San Andrés — Carrera de Informática**  
-**Asignatura:** Ingeniería III  
-**Tema:** Aseguramiento de calidad de software (QSA)  
-**Plataforma:** Android — Flutter / Dart  
-**Versión del software analizado:** 1.0.0+1, commit `28f68ac` de la rama `main`  
-**Repositorio:** <https://github.com/cmrnda/registro-pacientes-flutter> (visibilidad pública autorizada)  
-**Fecha de corte:** 8 de diciembre de 2026  
+**Universidad Mayor de San Andrés — Carrera de Informática**
+
+**Asignatura:** Ingeniería III
+
+**Tema:** Aseguramiento de calidad de software (QSA)
+
+**Plataforma:** Android — Flutter / Dart
+
+**Versión del software analizado:** 1.0.0+1, commit `28f68ac` de la rama `main`
+
+**Repositorio:** <https://github.com/cmrnda/registro-pacientes-flutter> (visibilidad pública autorizada)
+
+**Fecha de corte:** 8 de diciembre de 2026
 **Estado:** código y documentación sincronizados; análisis estático y compilación release verificados; ejecución en Android y casos de prueba pendientes.
 
 ## 1. Introducción y alcance
@@ -379,7 +385,8 @@ Se analiza el cuerpo de cada método de servicio, sin expandir los métodos llam
 
 ### 7.2 Módulo 1 — Búsqueda de pacientes
 
-**Archivo:** `lib/services/patient_service.dart`  
+**Archivo:** `lib/services/patient_service.dart`
+
 **Clase y método:** `PatientService.searchPatients(String input)`
 
 Código fuente analizado:
@@ -451,7 +458,8 @@ Estado de todos los caminos: pendientes de ejecución. El caso adicional de CI v
 
 ### 7.3 Módulo 2 — Registro de consultas
 
-**Archivo:** `lib/services/consultation_service.dart`  
+**Archivo:** `lib/services/consultation_service.dart`
+
 **Clase y método:** `ConsultationService.registerConsultation(...)`
 
 Código fuente analizado:
