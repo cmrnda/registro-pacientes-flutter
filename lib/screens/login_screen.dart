@@ -61,7 +61,12 @@ class _LoginScreenState extends State<LoginScreen> {
       await widget.onUnlock(key);
     } on AppException catch (e) {
       if (mounted) showMessage(context, e.message);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      assert(() {
+        debugPrint('No se pudo abrir el acceso seguro: $error');
+        debugPrintStack(stackTrace: stackTrace);
+        return true;
+      }());
       if (mounted) showMessage(context, 'No se pudo abrir el acceso seguro.');
     } finally {
       if (mounted) setState(() => _busy = false);
