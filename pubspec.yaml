@@ -1,0 +1,17 @@
+name: registro_pacientes
+description: Sistema de registro de pacientes para Ingenieria III.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.35.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite_sqlcipher: 3.4.1
+  flutter_secure_storage: 9.2.4
+  path: ^1.9.1
+flutter:
+  uses-material-design: true

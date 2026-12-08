@@ -1,0 +1,17 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.idea/
+android/local.properties
+android/.gradle/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+android/key.properties
+*.jks
+*.keystore
+*.pem
+*.p12
