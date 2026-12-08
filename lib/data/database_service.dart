@@ -14,7 +14,10 @@ class DatabaseService {
       path,
       password: key,
       version: 1,
-      onConfigure: (db) => db.execute('PRAGMA foreign_keys = ON'),
+      onConfigure: (db) async {
+        await db.execute('PRAGMA foreign_keys = ON');
+        await db.execute('PRAGMA secure_delete = ON');
+      },
       onCreate: (db, version) async {
         await db.execute('''CREATE TABLE patients (
           id INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -103,6 +103,7 @@ class _PatientSearchScreenState extends State<PatientSearchScreen> {
                     ),
                   TextField(
                     controller: _query,
+                    maxLength: 80,
                     onSubmitted: (_) => _search(),
                     textInputAction: TextInputAction.search,
                     decoration: const InputDecoration(
@@ -155,7 +156,11 @@ class _PatientSearchScreenState extends State<PatientSearchScreen> {
                             leading: const CircleAvatar(
                               child: Icon(Icons.person_outline),
                             ),
-                            title: Text(p.fullName),
+                            title: Text(
+                              p.fullName,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
                             subtitle: Text('CI: ${p.ci}'),
                             trailing: const Icon(Icons.chevron_right),
                             onTap: () => _select(p),

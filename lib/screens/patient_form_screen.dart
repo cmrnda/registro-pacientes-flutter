@@ -67,9 +67,24 @@ class _PatientFormScreenState extends State<PatientFormScreen> {
             style: Theme.of(context).textTheme.titleLarge,
           ),
           const SizedBox(height: 20),
-          InputField(controller: _ci, label: 'Cédula de identidad'),
-          InputField(controller: _first, label: 'Nombres'),
-          InputField(controller: _last, label: 'Apellidos'),
+          InputField(
+            controller: _ci,
+            label: 'Cédula de identidad',
+            maxLength: 16,
+            textCapitalization: TextCapitalization.characters,
+          ),
+          InputField(
+            controller: _first,
+            label: 'Nombres',
+            maxLength: 80,
+            textCapitalization: TextCapitalization.words,
+          ),
+          InputField(
+            controller: _last,
+            label: 'Apellidos',
+            maxLength: 80,
+            textCapitalization: TextCapitalization.words,
+          ),
           DateField(
             label: 'Fecha de nacimiento',
             date: _birth,
@@ -79,6 +94,7 @@ class _PatientFormScreenState extends State<PatientFormScreen> {
             controller: _phone,
             label: 'Teléfono',
             keyboardType: TextInputType.phone,
+            maxLength: 18,
           ),
           ActionButton(
             label: 'Guardar paciente',

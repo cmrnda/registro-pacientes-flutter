@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'data/database_service.dart';
@@ -20,7 +21,8 @@ class PatientRegistryApp extends StatefulWidget {
   State<PatientRegistryApp> createState() => _PatientRegistryAppState();
 }
 
-class _PatientRegistryAppState extends State<PatientRegistryApp> {
+class _PatientRegistryAppState extends State<PatientRegistryApp>
+    with WidgetsBindingObserver {
   final _db = DatabaseService();
   final _auth = AuthService();
   late final PatientRepository _patientRepository = PatientRepository(_db);
@@ -30,6 +32,28 @@ class _PatientRegistryAppState extends State<PatientRegistryApp> {
     _patientRepository,
   );
   bool _unlocked = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    unawaited(_db.close());
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (_unlocked &&
+        (state == AppLifecycleState.paused ||
+            state == AppLifecycleState.hidden)) {
+      unawaited(_logout());
+    }
+  }
 
   Future<void> _unlock(String key) async {
     await _db.open(key);
@@ -53,6 +77,7 @@ class _PatientRegistryAppState extends State<PatientRegistryApp> {
       colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF205DA8)),
       inputDecorationTheme: InputDecorationTheme(
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+        filled: true,
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(minimumSize: const Size(0, 50)),

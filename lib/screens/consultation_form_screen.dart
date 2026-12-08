@@ -76,9 +76,20 @@ class _ConsultationFormScreenState extends State<ConsultationFormScreen> {
             controller: _reason,
             label: 'Motivo de consulta',
             lines: 3,
+            maxLength: 500,
           ),
-          InputField(controller: _diagnosis, label: 'Diagnóstico', lines: 3),
-          InputField(controller: _treatment, label: 'Tratamiento', lines: 3),
+          InputField(
+            controller: _diagnosis,
+            label: 'Diagnóstico',
+            lines: 3,
+            maxLength: 1000,
+          ),
+          InputField(
+            controller: _treatment,
+            label: 'Tratamiento',
+            lines: 3,
+            maxLength: 1000,
+          ),
           ActionButton(
             label: 'Guardar consulta',
             busy: _busy,

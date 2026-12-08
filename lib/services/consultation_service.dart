@@ -25,6 +25,13 @@ class ConsultationService {
       throw const AppException('Ingresa el diagnóstico.');
     if (treatment.trim().isEmpty)
       throw const AppException('Ingresa el tratamiento.');
+    if (reason.trim().length > 500 ||
+        diagnosis.trim().length > 1000 ||
+        treatment.trim().length > 1000) {
+      throw const AppException(
+        'Uno de los textos supera la longitud permitida.',
+      );
+    }
     final day = dateOnly(date);
     if (day.isAfter(dateOnly(DateTime.now())) || day.year < 1900) {
       throw const AppException('Fecha de consulta inválida.');

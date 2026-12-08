@@ -16,6 +16,7 @@ class _LoginScreenState extends State<LoginScreen> {
   final _confirmation = TextEditingController();
   bool? _configured;
   bool _busy = false;
+  bool _obscure = true;
   String? _loadError;
 
   @override
@@ -107,21 +108,39 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 28),
                   TextField(
                     controller: _password,
-                    obscureText: true,
+                    obscureText: _obscure,
+                    maxLength: 128,
                     enableSuggestions: false,
                     autocorrect: false,
-                    decoration: const InputDecoration(
-                      labelText: 'Contraseña',
-                      prefixIcon: Icon(Icons.lock_outline),
-                    ),
+                    onSubmitted: _configured! ? (_) => _submit() : null,
+                    decoration:
+                        const InputDecoration(
+                          labelText: 'Contraseña',
+                          prefixIcon: Icon(Icons.lock_outline),
+                        ).copyWith(
+                          suffixIcon: IconButton(
+                            tooltip: _obscure
+                                ? 'Mostrar contraseña'
+                                : 'Ocultar contraseña',
+                            onPressed: () =>
+                                setState(() => _obscure = !_obscure),
+                            icon: Icon(
+                              _obscure
+                                  ? Icons.visibility
+                                  : Icons.visibility_off,
+                            ),
+                          ),
+                        ),
                   ),
                   if (!_configured!) ...[
                     const SizedBox(height: 16),
                     TextField(
                       controller: _confirmation,
-                      obscureText: true,
+                      obscureText: _obscure,
+                      maxLength: 128,
                       enableSuggestions: false,
                       autocorrect: false,
+                      onSubmitted: (_) => _submit(),
                       decoration: const InputDecoration(
                         labelText: 'Confirmar contraseña',
                       ),

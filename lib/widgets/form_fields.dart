@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../services/validation.dart';
 
 class InputField extends StatelessWidget {
@@ -8,11 +9,17 @@ class InputField extends StatelessWidget {
     required this.label,
     this.keyboardType,
     this.lines = 1,
+    this.maxLength,
+    this.textCapitalization = TextCapitalization.none,
+    this.inputFormatters,
   });
   final TextEditingController controller;
   final String label;
   final TextInputType? keyboardType;
   final int lines;
+  final int? maxLength;
+  final TextCapitalization textCapitalization;
+  final List<TextInputFormatter>? inputFormatters;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -21,6 +28,12 @@ class InputField extends StatelessWidget {
       controller: controller,
       keyboardType: keyboardType,
       maxLines: lines,
+      maxLength: maxLength,
+      textCapitalization: textCapitalization,
+      inputFormatters: inputFormatters,
+      textInputAction: lines > 1
+          ? TextInputAction.newline
+          : TextInputAction.next,
       decoration: InputDecoration(
         labelText: label,
         alignLabelWithHint: lines > 1,
@@ -67,7 +80,10 @@ class DateField extends StatelessWidget {
 }
 
 void showMessage(BuildContext context, String message) {
-  ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+  final messenger = ScaffoldMessenger.of(context);
+  messenger
+    ..clearSnackBars()
+    ..showSnackBar(SnackBar(content: Text(message)));
 }
 
 class ActionButton extends StatelessWidget {
