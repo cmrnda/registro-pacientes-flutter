@@ -1,7 +1,7 @@
-﻿Requerimiento;Caso de uso;Clase;Método;Caso de prueba;Estado
-RF1;CU-01;PatientService;registerPatient;CN-01..07, CN-29;"Implementado; CN-01 PASS en dispositivo (09/12/2026); resto pendiente"
-RF2;CU-02;PatientService;searchPatients;CN-08..13, CB-B01..07;"Implementado; CN-08 PASS en dispositivo (09/12/2026); resto pendiente"
-RF3;CU-03;ConsultationService;registerConsultation;CN-14..18, CN-30, CB-C01..11;"Implementado; formulario verificado en dispositivo; guardado pendiente de evidencia"
-RF4;CU-04;ConsultationService;getPatientHistory;CN-19..21;"Implementado; pendiente de ejecución"
-RNF1;CU-00, CU-05;"AuthService; DatabaseService; MainActivity";configure, unlock, open, close, onCreate;CN-22..28, SEG-01..05;"Implementado; CN-24 PASS en dispositivo; SEG-01..05 pendientes"
-RNF2;CU-01..CU-04;"PatientService; ConsultationService; DatabaseService";searchPatients, registerConsultation, findByPatient;PERF-01..04;"Implementado (índices, Future); no medido"
+﻿Requerimiento;Caso de uso;Clase;Método;Caso de prueba;Estado;Evidencia
+RF1;CU-01;PatientService;registerPatient;CN-01..07, CN-29;"Implementado; CN-01..07 y CN-29 PASS en dispositivo (09-10/12/2026)";docs/capturas/ejecucion-completa/, docs/capturas/ejecucion-final/CN-04*, CN-05*, CN-07*, CN-29*
+RF2;CU-02;PatientService;searchPatients;CN-08..13, CB-B01..07;"Implementado; CN-08..13 PASS; CB-B01..07 PASS (7/7); DEF-02 abierto (menor, tildes)";ejecucion-completa/, ejecucion-final/CN-12*, test/caja_blanca/search_patients_test.dart, docs/pruebas/logs/flutter_test.log
+RF3;CU-03;ConsultationService;registerConsultation;CN-14..18, CN-30, CB-C01..11;"Implementado; CN-14..18 y CN-30 PASS; CB-C01..11 PASS (11/11)";ejecucion-completa/, ejecucion-final/CN-16*, CN-17*, CN-30*, test/caja_blanca/register_consultation_test.dart
+RF4;CU-04;ConsultationService;getPatientHistory;CN-19..21;"Implementado; CN-19..21 PASS en dispositivo";ejecucion-completa/23..25, 29
+RNF1;CU-00, CU-05;"AuthService; DatabaseService; MainActivity";configure, unlock, open, close, onCreate;CN-22..28, SEG-01..05;"Implementado; CN-22..28 PASS; SEG-01..05 PASS (grabación de pantalla no verificable en el equipo)";docs/pruebas/seguridad/SEG-02..04_resultado.txt, ejecucion-final/CN-23*, CN-28*, SEG-04_recientes_release.png
+RNF2;CU-01..CU-04;"PatientService; ConsultationService; DatabaseService";registerPatient, searchPatients, registerConsultation, getPatientHistory;PERF-01..04;"PASS; 20 repeticiones por escenario, máximo 142,1 ms < 2.000 ms";docs/pruebas/rendimiento/rnf2_resumen.csv, rnf2_grafico.png

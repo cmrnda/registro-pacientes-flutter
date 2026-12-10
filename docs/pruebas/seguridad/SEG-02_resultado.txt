@@ -1,0 +1,15 @@
+SEG-02 - Verificacion de cifrado de la base de datos (copia extraida con adb run-as, build debug)
+Fecha: 2026-12-10T00:34:17
+Archivo: databases/patients.db  tamano: 28672 bytes  SHA-256: 1a99ee077a640647916dc70780c59f1cf4b3f6ac8055023573f70e50724391a6
+Cabecera 'SQLite format 3' presente: False
+Primeros 16 bytes (hex): 109a01d9e595a0e6e3e87696509b7e6f
+Texto plano 'Quispe' encontrado en el archivo: False
+Texto plano 'Mamani' encontrado en el archivo: False
+Texto plano '7654321' encontrado en el archivo: False
+Texto plano 'Paracetamol' encontrado en el archivo: False
+Texto plano 'Infecci' encontrado en el archivo: False
+Texto plano 'patients' encontrado en el archivo: False
+Texto plano 'consultations' encontrado en el archivo: False
+Texto plano 'CREATE TABLE' encontrado en el archivo: False
+Apertura con sqlite3 sin clave: FALLA -> DatabaseError file is not a database
+Entropia de Shannon: 7.994 bits/byte (8.0 = aleatorio)

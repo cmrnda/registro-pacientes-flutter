@@ -1,0 +1,7 @@
+﻿Requerimiento;Casos de prueba
+RF1;"CN-01..CN-07; CN-29"
+RF2;"CN-08..CN-13; CB-B01..CB-B07"
+RF3;"CN-14..CN-18; CN-30; CB-C01..CB-C11"
+RF4;CN-19..CN-21
+RNF1;"CN-22..CN-28; SEG-01..SEG-05"
+RNF2;PERF-01..PERF-04

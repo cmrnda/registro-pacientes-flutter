@@ -1,0 +1,27 @@
+@startuml secuencia_busqueda
+' RF2 — PatientSearchScreen._search() -> PatientService.searchPatients()
+skinparam shadowing false
+actor "Operador" as OP
+participant "PatientSearchScreen" as UI
+participant "PatientService" as PS
+participant "PatientRepository" as PR
+database "patients.db\n(SQLCipher)" as DB
+OP -> UI : escribe criterio y pulsa Buscar
+UI -> PS : searchPatients(input)
+alt criterio vacío / CI inválida / nombre inválido
+  PS --> UI : AppException(mensaje)
+  UI --> OP : muestra mensaje de error
+else criterio inicia con dígito
+  PS -> PR : searchByCi(ciNormalizada)
+  PR -> DB : SELECT ... WHERE ci = ?
+  DB --> PR : filas
+  PR --> PS : List<Patient>
+else criterio alfabético
+  PS -> PR : searchByName(query)
+  PR -> DB : SELECT ... LIKE ? ESCAPE '!'
+  DB --> PR : filas
+  PR --> PS : List<Patient>
+end
+PS --> UI : resultados (posiblemente vacíos)
+UI --> OP : lista o «No se encontraron pacientes.»
+@enduml

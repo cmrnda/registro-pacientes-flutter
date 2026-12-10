@@ -1,0 +1,7 @@
+﻿ID,Heading,Text,Type
+RF1,Registrar paciente.,"Guardar CI, nombres, apellidos, nacimiento y teléfono válidos. Rechazar CI duplicada, campos vacíos o formatos inválidos.",Funcional
+RF2,Buscar paciente.,"Buscar por CI exacta (si comienza con dígito) o nombre/apellido por coincidencia parcial. Mostrar resultados, ausencia de coincidencias o error de validación.",Funcional
+RF3,Registrar consulta médica.,"Seleccionar un paciente existente y guardar fecha, motivo, diagnóstico y tratamiento no vacíos. Rechazar fecha futura o anterior a 1900.",Funcional
+RF4,Consultar historial.,"Mostrar únicamente las consultas del paciente seleccionado, ordenadas por fecha descendente y por ID descendente en empate. Informar si no existen consultas.",Funcional
+RNF1,Confidencialidad de datos.,"Requerir contraseña local, almacenar únicamente un verificador derivado con sal, utilizar SQLCipher con clave aleatoria en almacenamiento seguro, bloquear la sesión al pasar a segundo plano e impedir capturas Android. Verificar estos mecanismos en dispositivo.",No funcional
+RNF2,Respuesta menor a 2 segundos.,"Medir cada operación desde la acción del usuario hasta el resultado visible; cada medición aceptada debe ser estrictamente menor a 2.000 ms, bajo condiciones de prueba documentadas.",No funcional

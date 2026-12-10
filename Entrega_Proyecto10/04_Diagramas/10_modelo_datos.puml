@@ -1,0 +1,23 @@
+@startuml modelo_datos
+hide circle
+skinparam shadowing false
+entity "patients" as P {
+  * id : INTEGER <<PK>>
+  --
+  * ci : TEXT <<UNIQUE>>
+  * first_name : TEXT
+  * last_name : TEXT
+  * birth_date : TEXT
+  * phone : TEXT
+}
+entity "consultations" as C {
+  * id : INTEGER <<PK>>
+  --
+  * patient_id : INTEGER <<FK>>
+  * date : TEXT
+  * reason : TEXT
+  * diagnosis : TEXT
+  * treatment : TEXT
+}
+P ||--o{ C : tiene
+@enduml

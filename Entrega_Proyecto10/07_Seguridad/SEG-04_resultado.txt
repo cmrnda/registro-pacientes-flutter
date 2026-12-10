@@ -1,0 +1,15 @@
+SEG-04 — Protección de pantalla (FLAG_SECURE) en compilación release
+Fecha: 2026-12-10 · Dispositivo: Huawei ELN-L03, Android 13 (API 33)
+APK: build/app/outputs/flutter-apk/app-release.apk (62,2 MB)
+SHA-256: baf3c7444c83799ec88377be6511925beee8005f84632123d5cad87f029ccfc2
+Firma: clave debug de Flutter (signingConfig "debug" en android/app/build.gradle.kts) — apta para pruebas académicas, no para publicación.
+
+1. Paquete instalado no depurable: dumpsys package -> flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ] (sin DEBUGGABLE, sin ALLOW_BACKUP).
+2. Ventana: dumpsys window -> MainActivity fl=... SECURE ...  => FLAG_SECURE activo.
+3. Captura de pantalla (adb shell screencap -p) con la app en primer plano: el sistema genera un archivo de 0 bytes (captura rechazada).
+4. Vista de recientes: miniatura en blanco, sin contenido (docs/capturas/ejecucion-final/SEG-04_recientes_release.png).
+5. Grabación de pantalla: el binario screenrecord no existe en este dispositivo Huawei (EMUI) -> NO EJECUTADO por limitación del equipo.
+   La protección FLAG_SECURE de Android cubre también la grabación (mismo mecanismo de capa segura), pero no se verificó empíricamente.
+
+Resultado: PASS (captura y recientes). Grabación: no verificada en dispositivo.
+Nota: en compilaciones debug la bandera no se aplica por diseño (MainActivity.kt), lo que permitió las capturas de documentación.

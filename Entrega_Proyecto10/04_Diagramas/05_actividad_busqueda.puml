@@ -1,0 +1,33 @@
+@startuml actividad_busqueda
+' PatientService.searchPatients — V(G) = 7
+start
+:query = input.trim();
+if (¿query vacío?) then (sí)
+  :AppException «Ingresa una cédula, nombre o apellido.»;
+  stop
+endif
+if (¿inicia con dígito?) then (sí)
+  :ci = _normalizeCi(query);
+  if (¿ci cumple ciPattern?) then (no)
+    :AppException «Cédula de búsqueda inválida.»;
+    stop
+  endif
+  :results = searchByCi(ci);
+else (no)
+  if (¿longitud > 80?) then (sí)
+    :AppException «Criterio de búsqueda inválido.»;
+    stop
+  elseif (¿patrón de nombre inválido?) then (sí)
+    :AppException «Criterio de búsqueda inválido.»;
+    stop
+  else (no)
+    :results = searchByName(query);
+  endif
+endif
+if (¿results vacío?) then (sí)
+  :retornar lista vacía;
+else (no)
+  :retornar results;
+endif
+stop
+@enduml

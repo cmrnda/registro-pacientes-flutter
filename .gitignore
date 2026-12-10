@@ -15,3 +15,8 @@ android/key.properties
 *.keystore
 *.pem
 *.p12
+
+# Entregables generados pesados
+Entrega_Proyecto10.zip
+*.apk
+coverage/

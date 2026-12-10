@@ -1,0 +1,17 @@
+﻿ID,Heading,Implements
+CLS-01,PatientRegistryApp,"CU-00, CU-05"
+CLS-02,LoginScreen,CU-00
+CLS-03,HomeScreen,"CU-01, CU-02, CU-03, CU-04, CU-05"
+CLS-04,PatientFormScreen,CU-01
+CLS-05,PatientSearchScreen,"CU-02, CU-03, CU-04"
+CLS-06,ConsultationFormScreen,CU-03
+CLS-07,HistoryScreen,CU-04
+CLS-08,AuthService,CU-00
+CLS-09,PatientService,"CU-01, CU-02"
+CLS-10,ConsultationService,"CU-03, CU-04"
+CLS-11,PatientRepository,"CU-01, CU-02, CU-03, CU-04"
+CLS-12,ConsultationRepository,"CU-03, CU-04"
+CLS-13,DatabaseService,"CU-00, CU-01, CU-02, CU-03, CU-04, CU-05"
+CLS-14,Patient,"CU-01, CU-02, CU-03, CU-04"
+CLS-15,MedicalConsultation,"CU-03, CU-04"
+CLS-16,MainActivity,CU-05
