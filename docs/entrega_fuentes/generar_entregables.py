@@ -275,7 +275,7 @@ def unificado():
     md = md.replace("en el **Documento de testing** (`Entrega_Proyecto10/02_Testing/`)", "en la **sección 13** de este documento")
     R.CAP_H, R.FIG_H = 7.5, 13
     R.CSS = R.CSS.replace(".shot img { max-height: 9.5cm", ".shot img { max-height: 7cm").replace("max-height: 20cm", "max-height: 13cm")
-    out = OUT / "00_Documento_Unico" / "Proyecto10_Documento_Final"
+    out = OUT / "00_Documento_Unico" / "Proyecto10_Documento_Completo"
     real(md, out, "Informe Final y Documento de Testing", ROOT)
     R.CAP_H, R.FIG_H = 9.5, 20
 
