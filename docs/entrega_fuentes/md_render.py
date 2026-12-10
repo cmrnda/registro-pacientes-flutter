@@ -10,6 +10,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
+CAP_H, FIG_H = 9.5, 20
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 CSS = """
@@ -69,6 +70,27 @@ def to_html(md_text, base: Path, cover_html="", toc=True, title="Documento", pag
             out.append("\n</div>\n"); continue
         if st == "<!--newpage-->":
             newpage = True; continue
+        if ln.strip() == "<!--grid-->":
+            imgs = []
+            i += 1
+            while i < len(lines) and lines[i].strip() != "<!--/grid-->":
+                mm = FIG.match(lines[i].strip())
+                if mm:
+                    imgs.append(mm)
+                i += 1
+            i += 1
+            from PIL import Image
+            cols = 4
+            t = d.add_table(rows=(len(imgs) + cols - 1) // cols, cols=cols)
+            for k, mm in enumerate(imgs):
+                fig += 1
+                cell = t.cell(k // cols, k % cols); cp = cell.paragraphs[0]; cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                img = base / mm.group(2); w, h = Image.open(img).size
+                cp.add_run().add_picture(str(img), height=Cm(min(7.5, 3.8 * h / w)))
+                c2 = cell.add_paragraph(); c2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                r = c2.add_run(f"Figura {fig}. "); r.bold = True; r.font.size = Pt(7.5)
+                c2.add_run(mm.group(1)).font.size = Pt(7.5)
+            continue
         m = FIG.match(ln.strip())
         if m:
             fig += 1
@@ -187,7 +209,7 @@ def md_to_docx(d, md_text, base: Path, shift=0):
             from PIL import Image
             img = base / m.group(2)
             w, h = Image.open(img).size
-            maxh = 9.5 if "capturas" in m.group(2) else 20
+            maxh = CAP_H if "capturas" in m.group(2) else FIG_H
             avail = (d.sections[-1].page_width - d.sections[-1].left_margin - d.sections[-1].right_margin) / 360000 - 0.5
             width = min(avail, avail if w / h > avail / maxh else maxh * w / h)
             p.add_run().add_picture(str(img), width=Cm(width))

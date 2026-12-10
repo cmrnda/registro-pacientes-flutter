@@ -255,8 +255,120 @@ def matrices():
         shutil.copytree(tdir / "reqview", out / "ReqView_importacion", dirs_exist_ok=True)
 
 
+def unificado():
+    """Informe final + documento de testing en un único documento continuo."""
+    global write_pair
+    cap = {}
+    real = write_pair
+    write_pair = lambda md, name, *a, **k: cap.__setitem__(name.name, md)
+    informe(); testing()
+    write_pair = real
+    inf = cap["Informe_Final_Proyecto10"]; tst = cap["Documento_Testing_Proyecto10"]
+    strip = lambda t: re.sub(r"\n?<!--(newpage|wide|/wide)-->\n?", "\n", t)
+    inf, tst = strip(inf), strip(tst)
+    tst = tst[:tst.index("## 5. Reporte de defectos")]
+    tst = re.sub(r"(?m)^### ", "#### ", tst)
+    tst = re.sub(r"(?m)^## (\d+)\. ", r"### 13.\1 ", tst)
+    tst = tst.replace("### 13.1 Objetivo y alcance", "Esta parte registra cada caso ejecutado con los campos de la plantilla de testing del docente (identificador, descripción, precondiciones, datos de entrada, pasos, resultado esperado, resultado obtenido, estado y evidencias). Los defectos se describen en la sección 8.3.\n\n### 13.1 Objetivo y alcance")
+    a = inf.index("## Anexo A")
+    md = inf[:a] + "\n## 13. Documento de testing (plantilla docente)\n\n" + tst + "\n" + inf[a:]
+    md = md.replace("en el **Documento de testing** (`Entrega_Proyecto10/02_Testing/`)", "en la **sección 13** de este documento")
+    R.CAP_H, R.FIG_H = 7.5, 13
+    R.CSS = R.CSS.replace(".shot img { max-height: 9.5cm", ".shot img { max-height: 7cm").replace("max-height: 20cm", "max-height: 13cm")
+    out = OUT / "00_Documento_Unico" / "Proyecto10_Documento_Final"
+    real(md, out, "Informe Final y Documento de Testing", ROOT)
+    R.CAP_H, R.FIG_H = 9.5, 20
+
+
 if __name__ == "__main__":
-    what = sys.argv[2:] or ["informe", "testing", "matrices"]
+    if sys.argv[2:] == ["unificado"]:
+        unificado(); print("unificado ok"); sys.exit()
+    what = [] if sys.argv[2:] == ["resumido"] else (sys.argv[2:] or ["informe", "testing", "matrices"])
     if "matrices" in what: matrices(); print("matrices ok")
     if "testing" in what: c = testing(); print("testing ok", len(c))
     if "informe" in what: informe(); print("informe ok")
+
+
+def resumido():
+    """Versión resumida (~30 páginas): sin anexos ni secciones repetidas; pruebas en tablas."""
+    global write_pair
+    cap = {}; real = write_pair
+    write_pair = lambda md, name, *a, **k: cap.__setitem__(name.name, md)
+    informe(); cases = testing()
+    write_pair = real
+    s = re.sub(r"\n?<!--(newpage|wide|/wide)-->\n?", "\n", cap["Informe_Final_Proyecto10"])
+    def cut(a, b):
+        nonlocal s
+        i = s.index(a); j = s.index(b, i) if b else len(s)
+        s = s[:i] + s[j:]
+    cut("### 8.1 ", "### 8.3 ")
+    cut("## 9. ", "## 10. ")
+    cut("### 11.2 Registro", "### 11.2.1")
+    cut("### 11.3 ", "### 11.4 ")
+    cut("## 12. ", None)
+    for rv in ("RV-03", "RV-04"):
+        i = s.index(f"![ReqView"); i = s.index(f"docs/capturas/reqview/{rv}"); a = s.rindex("\n", 0, i); b = s.index("\n", i)
+        s = s[:a] + s[b:]
+    s = re.sub(r"(?s)\| Material trabajado en la materia.*?\n\n", "", s, count=1)
+    short = lambda t, n=110: (re.sub(r"[`*]", "", t)[:n] + "…") if len(t) > n else re.sub(r"[`*]", "", t)
+    def tbl(prefix):
+        rows = [c for c in cases if c[0].startswith(prefix)]
+        return "| ID | Req. | Datos de entrada | Resultado obtenido | Estado |\n|---|---|---|---|---|\n" + "\n".join(
+            f"| {c[0]} | {c[1]} | {short(c[4], 70)} | {short(c[6] if c[7].strip().endswith('.png') else c[7])} | {c[8]} |" for c in rows) + "\n"
+    ex = [c for c in cases if c[0] == "CN-08"][0]
+    sec = f"""## 12. Registro de pruebas (plantilla docente)
+
+Cada caso se registró con los campos de la plantilla de testing del docente. Se muestra un caso completo como ejemplo; el resto se resume en tablas con el resultado obtenido (las capturas de cada caso están en `docs/capturas/` y en el Anexo de evidencias del paquete de entrega).
+
+### 12.1 Ejemplo completo: CN-08
+
+| Campo | Valor |
+|---|---|
+""" + "\n".join(f"| {k} | {str(v).replace('|', '/')} |" for k, v in zip(
+        ["Identificador", "Requerimiento", "Descripción / técnica", "Precondiciones", "Datos de entrada", "Pasos",
+         "Resultado esperado", "Resultado obtenido", "Estado", "Evidencias"], ex)) + f"""
+
+### 12.2 Caja negra (CN-01 a CN-30)
+
+{tbl("CN")}
+### 12.3 Seguridad (SEG-01 a SEG-05)
+
+{tbl("SEG")}
+### 12.4 Evidencias seleccionadas
+
+<!--grid-->
+
+![CN-01 Paciente registrado](docs/capturas/ejecucion-completa/09-paciente-registrado.png)
+
+![CN-02 CI duplicada](docs/capturas/ejecucion-completa/10-paciente-ci-duplicada.png)
+
+![CN-08 Búsqueda por CI](docs/capturas/ejecucion-completa/14-busqueda-por-cedula.png)
+
+![CN-14 Consulta registrada](docs/capturas/ejecucion-completa/22-consulta-registrada.png)
+
+![CN-19 Historial ordenado](docs/capturas/ejecucion-completa/24-historial-consultas.png)
+
+![CN-25 Contraseña incorrecta](docs/capturas/ejecucion-completa/27-acceso-contrasena-incorrecta.png)
+
+![CN-27 Bloqueo en segundo plano](docs/capturas/ejecucion-completa/28-bloqueo-segundo-plano.png)
+
+![SEG-04 Recientes en blanco (release)](docs/capturas/ejecucion-final/SEG-04_recientes_release.png)
+
+<!--/grid-->
+
+Rendimiento (PERF-01–04) y caja blanca (CB-B01–07, CB-C01–11) se detallan en las secciones 6.5 y 7; todos PASS.
+"""
+    s = s.rstrip() + "\n\n" + sec
+    s = s.replace("en el **Documento de testing** (`Entrega_Proyecto10/02_Testing/`)", "en la **sección 12**")
+    R.CAP_H, R.FIG_H = 6.5, 11
+    R.CSS += "\ntd:nth-child(2), th:nth-child(2) { min-width: 2.6em; } td:nth-child(5), th:nth-child(5) { min-width: 3.4em; }\n"
+    R.CSS = R.CSS.replace(".shot img { max-height: 9.5cm", ".shot img { max-height: 6.5cm").replace("max-height: 20cm", "max-height: 11cm")
+    R.CSS = R.CSS.replace(".grid figure { width: 31%;", ".grid figure { width: 23%;").replace(".grid img { max-height: 8.2cm", ".grid img { max-height: 6.5cm")
+    out = OUT / "00_Documento_Unico" / "Proyecto10_Documento_Final"
+    real(s, out, "Informe Final del Proyecto", ROOT)
+    import fitz
+    print("páginas PDF:", fitz.open(out.with_suffix(".pdf")).page_count)
+
+
+if sys.argv[2:] == ["resumido"]:
+    resumido(); sys.exit()
