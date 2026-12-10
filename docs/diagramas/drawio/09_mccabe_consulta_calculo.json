@@ -1,0 +1,136 @@
+{
+  "modulo": "09_mccabe_consulta",
+  "N": 20,
+  "E": 29,
+  "P": 10,
+  "R": 11,
+  "V_regiones": 11,
+  "V_aristas_nodos": 11,
+  "V_predicados": 11,
+  "regiones": [
+    {
+      "region": "R1",
+      "nodos_frontera": [
+        2,
+        3,
+        20,
+        5,
+        4
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R2",
+      "nodos_frontera": [
+        4,
+        5,
+        20,
+        7,
+        6
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R3",
+      "nodos_frontera": [
+        6,
+        7,
+        20,
+        9,
+        8
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R4",
+      "nodos_frontera": [
+        8,
+        9,
+        20,
+        13,
+        10
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R5",
+      "nodos_frontera": [
+        10,
+        13,
+        11
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R6",
+      "nodos_frontera": [
+        11,
+        13,
+        12
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R7",
+      "nodos_frontera": [
+        12,
+        13,
+        20,
+        16,
+        14
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R8",
+      "nodos_frontera": [
+        14,
+        16,
+        15
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R9",
+      "nodos_frontera": [
+        15,
+        16,
+        20,
+        19,
+        17
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R10",
+      "nodos_frontera": [
+        18,
+        17,
+        19,
+        20
+      ],
+      "exterior": false
+    },
+    {
+      "region": "R11",
+      "nodos_frontera": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        3,
+        2
+      ],
+      "exterior": true
+    }
+  ]
+}

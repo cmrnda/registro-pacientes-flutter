@@ -1,0 +1,11 @@
+@startuml despliegue
+skinparam shadowing false
+node "Dispositivo Android" {
+  artifact "app-release.apk\n(bo.edu.umsa.registro_pacientes)" as APK
+  database "patients.db\nSQLCipher + secure_delete" as DB
+  component "Android Keystore /\nEncryptedSharedPreferences\n(flutter_secure_storage)" as KS
+}
+APK --> DB : sqflite_sqlcipher
+APK --> KS : sal, hash PBKDF2, dbKey
+note right of APK : Sin backend ni red.\nallowBackup=false\nFLAG_SECURE en release
+@enduml

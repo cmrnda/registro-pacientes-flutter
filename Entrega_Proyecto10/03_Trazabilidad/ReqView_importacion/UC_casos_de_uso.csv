@@ -1,0 +1,7 @@
+﻿ID,Heading,Satisfies
+CU-00,Acceder al sistema,RNF1
+CU-01,Registrar paciente,"RF1, RNF2"
+CU-02,Buscar paciente,"RF2, RNF2"
+CU-03,Registrar consulta médica,"RF2, RF3, RNF2"
+CU-04,Consultar historial,"RF2, RF4, RNF2"
+CU-05,Cerrar o bloquear sesión,RNF1

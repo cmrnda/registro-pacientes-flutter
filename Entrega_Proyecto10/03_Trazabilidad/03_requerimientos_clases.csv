@@ -1,0 +1,7 @@
+﻿Requerimiento;PatientRegistryApp;LoginScreen;HomeScreen;PatientFormScreen;PatientSearchScreen;ConsultationFormScreen;HistoryScreen;AuthService;PatientService;ConsultationService;PatientRepository;ConsultationRepository;DatabaseService;Patient;MedicalConsultation;MainActivity
+RF1;;;X;X;;;;;X;;X;;X;X;;
+RF2;;;X;;X;;;;X;;X;;X;X;;
+RF3;;;X;;X;X;;;;X;X;X;X;X;X;
+RF4;;;X;;X;;X;;;X;X;X;X;X;X;
+RNF1;X;X;X;;;;;X;;;;;X;;;X
+RNF2;;;;;;;;;X;X;X;X;X;;;

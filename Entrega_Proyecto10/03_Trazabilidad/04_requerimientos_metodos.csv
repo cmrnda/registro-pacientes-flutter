@@ -1,0 +1,27 @@
+﻿Requerimiento;Clase;Método;Archivo
+RF1;PatientFormScreen;_save();lib/screens/patient_form_screen.dart
+RF1;PatientService;registerPatient(Patient);lib/services/patient_service.dart
+RF1;PatientRepository;existsByCi(String);lib/data/patient_repository.dart
+RF1;PatientRepository;insert(Patient);lib/data/patient_repository.dart
+RF2;PatientSearchScreen;_search();lib/screens/patient_search_screen.dart
+RF2;PatientService;searchPatients(String);lib/services/patient_service.dart
+RF2;PatientRepository;searchByCi(String);lib/data/patient_repository.dart
+RF2;PatientRepository;searchByName(String);lib/data/patient_repository.dart
+RF3;ConsultationFormScreen;_save();lib/screens/consultation_form_screen.dart
+RF3;ConsultationService;registerConsultation(...);lib/services/consultation_service.dart
+RF3;PatientRepository;existsById(int);lib/data/patient_repository.dart
+RF3;ConsultationRepository;insert(MedicalConsultation);lib/data/consultation_repository.dart
+RF4;HistoryScreen;initState();lib/screens/history_screen.dart
+RF4;ConsultationService;getPatientHistory(int);lib/services/consultation_service.dart
+RF4;ConsultationRepository;findByPatient(int);lib/data/consultation_repository.dart
+RNF1;AuthService;configure(String);lib/services/auth_service.dart
+RNF1;AuthService;unlock(String);lib/services/auth_service.dart
+RNF1;AuthService;_save(...);lib/services/auth_service.dart
+RNF1;DatabaseService;open(String);lib/data/database_service.dart
+RNF1;DatabaseService;close();lib/data/database_service.dart
+RNF1;_PatientRegistryAppState;didChangeAppLifecycleState(...);lib/main.dart
+RNF1;_PatientRegistryAppState;_logout();lib/main.dart
+RNF1;MainActivity;onCreate(Bundle?);android/.../MainActivity.kt
+RNF2;PatientService;searchPatients(String);lib/services/patient_service.dart
+RNF2;ConsultationRepository;findByPatient(int);lib/data/consultation_repository.dart
+RNF2;DatabaseService;open(String) — índices;lib/data/database_service.dart

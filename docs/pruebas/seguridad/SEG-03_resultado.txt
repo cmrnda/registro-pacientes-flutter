@@ -1,0 +1,17 @@
+SEG-03 - Almacenamiento de credenciales, manifiesto y logs (2026-12-10T00:34:33-04:00)
+Dispositivo: Huawei ELN-L03, Android 13 (API 33); build debug 1.0.0+1
+
+1) shared_prefs/FlutterSecureStorage.xml (EncryptedSharedPreferences):
+   entradas: 3
+   - nombre de clave visible en claro: False | longitud valor: 300 | contiene local_access_v1 en claro: False
+   - nombre de clave visible en claro: True | longitud valor: 484 | contiene local_access_v1 en claro: False
+   - nombre de clave visible en claro: True | longitud valor: 410 | contiene local_access_v1 en claro: False
+   Conclusion: la entrada de acceso (sal, verificador PBKDF2, dbKey) se guarda cifrada; ni el nombre 'local_access_v1' ni la contrasena aparecen en claro.
+
+2) AndroidManifest.xml (main):
+   2:    <application android:allowBackup="false" android:fullBackupContent="false"
+   Permisos declarados en el manifiesto principal: 0
+
+3) logcat -d (buffer actual tras la ejecucion de pruebas) buscando datos ficticios y contrasena de prueba:
+   coincidencias: 0
+   Limitacion: el buffer de logcat es circular; solo cubre los eventos recientes.

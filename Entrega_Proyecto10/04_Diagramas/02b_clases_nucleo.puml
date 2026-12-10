@@ -1,0 +1,80 @@
+@startuml clases_nucleo
+title Diagrama de clases — vista núcleo (RF1–RF4, RNF1)
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype ortho
+left to right direction
+package "Lógica (lib/services)" {
+  class PatientService {
+    - _repository : PatientRepository
+    + {static} ciPattern : RegExp
+    + registerPatient(patient : Patient) : Future<int>
+    + searchPatients(input : String) : Future<List<Patient>>
+  }
+  class ConsultationService {
+    - _repository : ConsultationRepository
+    - _patients : PatientRepository
+    + registerConsultation(patientId : int, date : DateTime, reason : String, diagnosis : String, treatment : String) : Future<int>
+    + getPatientHistory(patientId : int) : Future<List<MedicalConsultation>>
+  }
+  class AppException {
+    + message : String
+  }
+}
+package "Seguridad (RNF1)" {
+  class AuthService {
+    - _storage : FlutterSecureStorage
+    + isConfigured() : Future<bool>
+    + configure(password : String) : Future<String>
+    + unlock(password : String) : Future<String>
+  }
+}
+package "Persistencia (lib/data)" {
+  class PatientRepository {
+    + insert(patient : Patient) : Future<int>
+    + existsByCi(ci : String) : Future<bool>
+    + existsById(id : int) : Future<bool>
+    + searchByCi(ci : String) : Future<List<Patient>>
+    + searchByName(name : String) : Future<List<Patient>>
+  }
+  class ConsultationRepository {
+    + insert(c : MedicalConsultation) : Future<int>
+    + findByPatient(patientId : int) : Future<List<MedicalConsultation>>
+  }
+  class DatabaseService {
+    - _database : Database?
+    + open(key : String) : Future<void>
+    + close() : Future<void>
+  }
+}
+package "Modelo (lib/models)" {
+  class Patient {
+    + id : int?
+    + ci : String
+    + firstName : String
+    + lastName : String
+    + birthDate : DateTime
+    + phone : String
+  }
+  class MedicalConsultation {
+    + id : int?
+    + patientId : int
+    + date : DateTime
+    + reason : String
+    + diagnosis : String
+    + treatment : String
+  }
+}
+PatientService --> "1" PatientRepository
+ConsultationService --> "1" ConsultationRepository
+ConsultationService --> "1" PatientRepository
+PatientRepository --> "1" DatabaseService
+ConsultationRepository --> "1" DatabaseService
+PatientService ..> AppException : «throws»
+ConsultationService ..> AppException : «throws»
+AuthService ..> AppException : «throws»
+PatientRepository ..> Patient
+ConsultationRepository ..> MedicalConsultation
+Patient "1" -- "0..*" MedicalConsultation : patientId >
+@enduml

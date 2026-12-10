@@ -1,0 +1,1469 @@
+{
+ "id": "PROY10",
+ "documents": [
+  {
+   "id": "REQ",
+   "guid": "14d88dab-cb87-5233-b7c6-e4cdfa147bdf",
+   "name": "Requerimientos",
+   "lastId": 6,
+   "createdOn": "2026-12-10T12:00:00.000Z",
+   "lastChangedOn": "2026-12-10T12:00:00.000Z",
+   "attributes": {
+    "code": {
+     "name": "Código",
+     "type": "string"
+    },
+    "kind": {
+     "name": "Tipo",
+     "type": "string"
+    }
+   },
+   "templateColumns": {
+    "a2b8723b-825b-5538-9d48-10303add6cb4": {
+     "label": "Satisfecho por (CU)",
+     "template": "{{#eachInlinkWith type=\"satisfaction\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachInlinkWith}}\n"
+    },
+    "5a0149bc-98ad-5a6f-9abe-1eb4a2bf19ea": {
+     "label": "Verificado por (pruebas)",
+     "template": "{{#eachInlinkWith type=\"verification\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachInlinkWith}}\n"
+    }
+   },
+   "data": [
+    {
+     "id": "1",
+     "guid": "3101a7d7-076f-57f9-844c-2f97e5e50678",
+     "code": "RF1",
+     "heading": "RF1 Registrar paciente.",
+     "text": "<p>Guardar CI, nombres, apellidos, nacimiento y teléfono válidos. Rechazar CI duplicada, campos vacíos o formatos inválidos.</p>",
+     "kind": "Funcional"
+    },
+    {
+     "id": "2",
+     "guid": "baa1d7c6-ba67-5b80-8930-9a32e6f4a2ba",
+     "code": "RF2",
+     "heading": "RF2 Buscar paciente.",
+     "text": "<p>Buscar por CI exacta (si comienza con dígito) o nombre/apellido por coincidencia parcial. Mostrar resultados, ausencia de coincidencias o error de validación.</p>",
+     "kind": "Funcional"
+    },
+    {
+     "id": "3",
+     "guid": "954db5c9-0d9b-5f75-964d-f1a36945280c",
+     "code": "RF3",
+     "heading": "RF3 Registrar consulta médica.",
+     "text": "<p>Seleccionar un paciente existente y guardar fecha, motivo, diagnóstico y tratamiento no vacíos. Rechazar fecha futura o anterior a 1900.</p>",
+     "kind": "Funcional"
+    },
+    {
+     "id": "4",
+     "guid": "cc6cf969-ac7d-5088-a687-ca4193cd5d14",
+     "code": "RF4",
+     "heading": "RF4 Consultar historial.",
+     "text": "<p>Mostrar únicamente las consultas del paciente seleccionado, ordenadas por fecha descendente y por ID descendente en empate. Informar si no existen consultas.</p>",
+     "kind": "Funcional"
+    },
+    {
+     "id": "5",
+     "guid": "78952a3b-e356-52c2-bbb6-ba01292a4385",
+     "code": "RNF1",
+     "heading": "RNF1 Confidencialidad de datos.",
+     "text": "<p>Requerir contraseña local, almacenar únicamente un verificador derivado con sal, utilizar SQLCipher con clave aleatoria en almacenamiento seguro, bloquear la sesión al pasar a segundo plano e impedir capturas Android. Verificar estos mecanismos en dispositivo.</p>",
+     "kind": "No funcional"
+    },
+    {
+     "id": "6",
+     "guid": "375a7379-948b-5ee8-93c4-07e37d860b79",
+     "code": "RNF2",
+     "heading": "RNF2 Respuesta menor a 2 segundos.",
+     "text": "<p>Medir cada operación desde la acción del usuario hasta el resultado visible; cada medición aceptada debe ser estrictamente menor a 2.000 ms, bajo condiciones de prueba documentadas.</p>",
+     "kind": "No funcional"
+    }
+   ],
+   "views": {
+    "Trazabilidad": {
+     "default": true,
+     "columns": [
+      {
+       "columnId": "id",
+       "width": 80
+      },
+      {
+       "columnId": "code",
+       "width": 90
+      },
+      {
+       "columnId": "description",
+       "width": 380
+      },
+      {
+       "templateColumnId": "a2b8723b-825b-5538-9d48-10303add6cb4",
+       "width": 260
+      },
+      {
+       "templateColumnId": "5a0149bc-98ad-5a6f-9abe-1eb4a2bf19ea",
+       "width": 260
+      },
+      {
+       "columnId": "kind",
+       "width": 110
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "UC",
+   "guid": "07920f2b-8f3f-5959-879e-17406a2de725",
+   "name": "Casos de uso",
+   "lastId": 6,
+   "createdOn": "2026-12-10T12:00:00.000Z",
+   "lastChangedOn": "2026-12-10T12:00:00.000Z",
+   "attributes": {
+    "code": {
+     "name": "Código",
+     "type": "string"
+    }
+   },
+   "templateColumns": {
+    "f585bc14-ecf9-5be4-b412-251afb944e9e": {
+     "label": "Satisface (REQ)",
+     "template": "{{#eachOutlinkWith type=\"satisfaction\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachOutlinkWith}}\n"
+    },
+    "88074b50-3d51-5956-9391-964d3fe4d387": {
+     "label": "Implementado por (clases)",
+     "template": "{{#eachInlinkWith type=\"implementation\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachInlinkWith}}\n"
+    }
+   },
+   "data": [
+    {
+     "id": "1",
+     "guid": "cd128393-49ad-5ed4-89bb-565283d354ef",
+     "code": "CU-00",
+     "heading": "CU-00 Acceder al sistema",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "2",
+     "guid": "22d07956-dbb7-524e-a542-e0b012245b3e",
+     "code": "CU-01",
+     "heading": "CU-01 Registrar paciente",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-1",
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "3",
+     "guid": "8c2ce414-7e00-5259-9e7e-f17bde34a7f1",
+     "code": "CU-02",
+     "heading": "CU-02 Buscar paciente",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-2",
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "4",
+     "guid": "854b83c6-aaf1-5a19-b677-d1139dfbdac3",
+     "code": "CU-03",
+     "heading": "CU-03 Registrar consulta médica",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-2",
+       "REQ-3",
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "5",
+     "guid": "d5365bf7-36ab-5003-944f-5c03fc130b99",
+     "code": "CU-04",
+     "heading": "CU-04 Consultar historial",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-2",
+       "REQ-4",
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "6",
+     "guid": "39773c7e-d115-523e-a4e9-2c160df1c9db",
+     "code": "CU-05",
+     "heading": "CU-05 Cerrar o bloquear sesión",
+     "text": "<p>Actor: operador autorizado.</p>",
+     "links": {
+      "satisfaction": [
+       "REQ-5"
+      ]
+     }
+    }
+   ],
+   "views": {
+    "Trazabilidad": {
+     "default": true,
+     "columns": [
+      {
+       "columnId": "id",
+       "width": 80
+      },
+      {
+       "columnId": "code",
+       "width": 90
+      },
+      {
+       "columnId": "description",
+       "width": 380
+      },
+      {
+       "templateColumnId": "f585bc14-ecf9-5be4-b412-251afb944e9e",
+       "width": 260
+      },
+      {
+       "templateColumnId": "88074b50-3d51-5956-9391-964d3fe4d387",
+       "width": 260
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "CLS",
+   "guid": "fce948a2-dc49-5568-aa6a-5aa0cb7715cb",
+   "name": "Clases",
+   "lastId": 16,
+   "createdOn": "2026-12-10T12:00:00.000Z",
+   "lastChangedOn": "2026-12-10T12:00:00.000Z",
+   "attributes": {
+    "code": {
+     "name": "Código",
+     "type": "string"
+    }
+   },
+   "templateColumns": {
+    "b10fad34-5090-56aa-997a-edbb90c0af3c": {
+     "label": "Implementa (CU)",
+     "template": "{{#eachOutlinkWith type=\"implementation\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachOutlinkWith}}\n"
+    }
+   },
+   "data": [
+    {
+     "id": "1",
+     "guid": "67289ee6-4817-51db-a4d8-23ed11eb29ef",
+     "code": "PatientRegistryApp",
+     "heading": "PatientRegistryApp",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-1",
+       "UC-6"
+      ]
+     }
+    },
+    {
+     "id": "2",
+     "guid": "98d5e8e8-ef07-54f7-a4ac-46d6178132a3",
+     "code": "LoginScreen",
+     "heading": "LoginScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-1"
+      ]
+     }
+    },
+    {
+     "id": "3",
+     "guid": "76b58cad-1fcc-5060-9786-2d6c5c47919b",
+     "code": "HomeScreen",
+     "heading": "HomeScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-2",
+       "UC-3",
+       "UC-4",
+       "UC-5",
+       "UC-6"
+      ]
+     }
+    },
+    {
+     "id": "4",
+     "guid": "20a74125-f991-5855-a723-ae3fc83edff4",
+     "code": "PatientFormScreen",
+     "heading": "PatientFormScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-2"
+      ]
+     }
+    },
+    {
+     "id": "5",
+     "guid": "2708585d-0825-5eef-b8ef-1505cac474a9",
+     "code": "PatientSearchScreen",
+     "heading": "PatientSearchScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-3",
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "6",
+     "guid": "1047c8fc-9b09-563b-be4e-2ee529f22939",
+     "code": "ConsultationFormScreen",
+     "heading": "ConsultationFormScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-4"
+      ]
+     }
+    },
+    {
+     "id": "7",
+     "guid": "1207bc72-6901-5713-9f07-ad980614dba9",
+     "code": "HistoryScreen",
+     "heading": "HistoryScreen",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "8",
+     "guid": "68ced9df-60a4-5491-b021-709e151d1763",
+     "code": "AuthService",
+     "heading": "AuthService",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-1"
+      ]
+     }
+    },
+    {
+     "id": "9",
+     "guid": "8203bdeb-79e6-54f8-a28d-4874e1001e89",
+     "code": "PatientService",
+     "heading": "PatientService",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-2",
+       "UC-3"
+      ]
+     }
+    },
+    {
+     "id": "10",
+     "guid": "3d915889-a751-5e77-bf8e-07109cc242a7",
+     "code": "ConsultationService",
+     "heading": "ConsultationService",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "11",
+     "guid": "3cb507d6-dda8-59b3-8331-25e23d86d0f1",
+     "code": "PatientRepository",
+     "heading": "PatientRepository",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-2",
+       "UC-3",
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "12",
+     "guid": "2e8f1b24-4b95-563b-bb21-22782e99029a",
+     "code": "ConsultationRepository",
+     "heading": "ConsultationRepository",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "13",
+     "guid": "3679a88e-f576-5647-ae28-d4cc7c653df4",
+     "code": "DatabaseService",
+     "heading": "DatabaseService",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-1",
+       "UC-2",
+       "UC-3",
+       "UC-4",
+       "UC-5",
+       "UC-6"
+      ]
+     }
+    },
+    {
+     "id": "14",
+     "guid": "5b0c5af1-83b1-5d5d-8a7e-e53bdaf31332",
+     "code": "Patient",
+     "heading": "Patient",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-2",
+       "UC-3",
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "15",
+     "guid": "6688dff4-35bf-59a0-9f08-f6fc190f2a98",
+     "code": "MedicalConsultation",
+     "heading": "MedicalConsultation",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-4",
+       "UC-5"
+      ]
+     }
+    },
+    {
+     "id": "16",
+     "guid": "576ceb70-a48c-5520-afc8-723932332223",
+     "code": "MainActivity",
+     "heading": "MainActivity",
+     "text": "<p>Clase del código Flutter (lib/).</p>",
+     "links": {
+      "implementation": [
+       "UC-6"
+      ]
+     }
+    }
+   ],
+   "views": {
+    "Trazabilidad": {
+     "default": true,
+     "columns": [
+      {
+       "columnId": "id",
+       "width": 80
+      },
+      {
+       "columnId": "code",
+       "width": 90
+      },
+      {
+       "columnId": "description",
+       "width": 380
+      },
+      {
+       "templateColumnId": "b10fad34-5090-56aa-997a-edbb90c0af3c",
+       "width": 260
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TESTS",
+   "guid": "7aad0974-e727-56a4-b38f-3f25dfa0b8f3",
+   "name": "Casos de prueba",
+   "lastId": 57,
+   "createdOn": "2026-12-10T12:00:00.000Z",
+   "lastChangedOn": "2026-12-10T12:00:00.000Z",
+   "attributes": {
+    "code": {
+     "name": "Código",
+     "type": "string"
+    },
+    "ttype": {
+     "name": "Técnica",
+     "type": "string"
+    },
+    "expected": {
+     "name": "Resultado esperado",
+     "type": "xhtml"
+    },
+    "status": {
+     "name": "Estado",
+     "type": "enum",
+     "values": [
+      {
+       "key": "PASS"
+      },
+      {
+       "key": "NO PASS"
+      },
+      {
+       "key": "BLOQUEADO"
+      },
+      {
+       "key": "NO EJECUTADO"
+      }
+     ]
+    }
+   },
+   "templateColumns": {
+    "3795edae-8b91-5f08-a09d-c782c56aad72": {
+     "label": "Verifica (REQ)",
+     "template": "{{#eachOutlinkWith type=\"verification\"}}\n  <p>&#x25B8; {{#hyperlink}}{{docObjId}}{{/hyperlink}}: {{shortDescription maxLength=60}}</p>\n{{/eachOutlinkWith}}\n"
+    }
+   },
+   "data": [
+    {
+     "id": "1",
+     "guid": "3b14a209-179d-5ed4-b15a-08956502aa73",
+     "code": "CN-01",
+     "heading": "CN-01 — Caja negra",
+     "text": "<p>Registrar A con datos válidos y CI aún no registrada</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Paciente registrado correctamente.»; A buscable</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "2",
+     "guid": "917bd210-2118-5157-a223-445a74c43f69",
+     "code": "CN-02",
+     "heading": "CN-02 — Caja negra",
+     "text": "<p>Registrar A nuevamente</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Ya existe un paciente con esa cédula.»; no duplicar</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "3",
+     "guid": "aa5953ff-6e20-55ea-946d-874ba9f35684",
+     "code": "CN-03",
+     "heading": "CN-03 — Caja negra",
+     "text": "<p>CI 1234 con demás datos válidos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Cédula de identidad inválida.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "4",
+     "guid": "d973b2a7-2099-5082-b65a-b0b174cb5d58",
+     "code": "CN-04",
+     "heading": "CN-04 — Caja negra",
+     "text": "<p>Nombre vacío; demás datos válidos y CI nueva</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Completa nombres y apellidos.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "5",
+     "guid": "48999830-90d7-50cb-aee3-5b5fdfe6a1a7",
+     "code": "CN-05",
+     "heading": "CN-05 — Caja negra",
+     "text": "<p>Teléfono 123456; demás datos válidos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Teléfono inválido.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "6",
+     "guid": "a6b6eca4-cdca-5382-a762-dccd17af1200",
+     "code": "CN-06",
+     "heading": "CN-06 — Caja negra",
+     "text": "<p>Intentar guardar sin elegir nacimiento</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Selecciona la fecha de nacimiento.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "7",
+     "guid": "83d05494-da8c-58cc-a997-f1f4564874db",
+     "code": "CN-07",
+     "heading": "CN-07 — Caja negra",
+     "text": "<p>CI 12345 y teléfono 1234567; datos restantes válidos, CI nueva</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Registro permitido (límites inferiores)</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "8",
+     "guid": "0463e139-61a2-5902-a289-2eb0f4c4e9e3",
+     "code": "CN-08",
+     "heading": "CN-08 — Caja negra",
+     "text": "<p>Buscar 1234567 con A existente</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Mostrar A</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "9",
+     "guid": "bfb3d098-dd5c-52e7-a4a4-167f97528dbf",
+     "code": "CN-09",
+     "heading": "CN-09 — Caja negra",
+     "text": "<p>Buscar Ana</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Mostrar A por coincidencia de nombre</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "10",
+     "guid": "8c9010f6-2ef7-5da5-bc3e-f4df57828ebb",
+     "code": "CN-10",
+     "heading": "CN-10 — Caja negra",
+     "text": "<p>Buscar Prueba</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Mostrar A por apellido</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "11",
+     "guid": "16aad529-1623-52c4-9dbf-63513b619f3d",
+     "code": "CN-11",
+     "heading": "CN-11 — Caja negra",
+     "text": "<p>Buscar tres espacios</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Ingresa una cédula, nombre o apellido.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "12",
+     "guid": "5e799b3c-93fe-510d-8572-8e222539039c",
+     "code": "CN-12",
+     "heading": "CN-12 — Caja negra",
+     "text": "<p>Buscar 12</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Cédula de búsqueda inválida.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "13",
+     "guid": "b3f4dbaa-4a82-57ef-97d0-8c7cdaf97d5e",
+     "code": "CN-13",
+     "heading": "CN-13 — Caja negra",
+     "text": "<p>Buscar SinCoincidenciaXYZ (no registrada)</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«No se encontraron pacientes.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "14",
+     "guid": "0eb0bffa-9f95-5efa-8572-ac3501538dce",
+     "code": "CN-14",
+     "heading": "CN-14 — Caja negra",
+     "text": "<p>Seleccionar A, registrar A1 con datos completos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Consulta registrada correctamente.»; aparece A1</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "15",
+     "guid": "df74dc9e-c592-5400-814a-c97117d17be9",
+     "code": "CN-15",
+     "heading": "CN-15 — Caja negra",
+     "text": "<p>Seleccionar A, motivo vacío, demás válidos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Ingresa el motivo de consulta.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "16",
+     "guid": "64b65249-6be2-5ab7-bd8f-33678dd0829f",
+     "code": "CN-16",
+     "heading": "CN-16 — Caja negra",
+     "text": "<p>Diagnóstico vacío, demás válidos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Ingresa el diagnóstico.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "17",
+     "guid": "46585d19-f16e-5c9f-a88c-b0bd4c99d408",
+     "code": "CN-17",
+     "heading": "CN-17 — Caja negra",
+     "text": "<p>Tratamiento vacío, demás válidos</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Ingresa el tratamiento.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "18",
+     "guid": "6eed3059-a550-5dd7-af74-f13a633cd29e",
+     "code": "CN-18",
+     "heading": "CN-18 — Caja negra",
+     "text": "<p>Intentar seleccionar una fecha futura en selector</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>No debe permitir seleccionar un día posterior al actual</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "19",
+     "guid": "e3eb8645-5b09-57d8-b54e-65f509c3f0e4",
+     "code": "CN-19",
+     "heading": "CN-19 — Caja negra",
+     "text": "<p>Con A1 y A2 registradas, consultar A</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Mostrar A2 antes de A1</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-4"
+      ]
+     }
+    },
+    {
+     "id": "20",
+     "guid": "1e15d01b-71ab-5f0e-9f46-fb6a8aa44e90",
+     "code": "CN-20",
+     "heading": "CN-20 — Caja negra",
+     "text": "<p>Registrar B sin consultas; consultar B</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«No hay consultas registradas.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-4"
+      ]
+     }
+    },
+    {
+     "id": "21",
+     "guid": "73488d13-2baf-5785-9ed8-99b536ed078d",
+     "code": "CN-21",
+     "heading": "CN-21 — Caja negra",
+     "text": "<p>Cerrar app, abrir, desbloquear y consultar A</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Persisten A1/A2; no aparecen consultas de otros pacientes</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-4"
+      ]
+     }
+    },
+    {
+     "id": "22",
+     "guid": "6f6e49b5-1de1-5641-b7f1-d67ce4a3c458",
+     "code": "CN-22",
+     "heading": "CN-22 — Caja negra",
+     "text": "<p>Primer acceso, contraseña 1234567 y confirmación igual</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Usa al menos 8 caracteres.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "23",
+     "guid": "2f9e6a30-0459-5fa2-b03e-1ab38d33af3b",
+     "code": "CN-23",
+     "heading": "CN-23 — Caja negra",
+     "text": "<p>Contraseña inicial y confirmación distintas</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Las contraseñas no coinciden.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "24",
+     "guid": "36c3005c-dfa1-5a83-a4a7-cd25991db631",
+     "code": "CN-24",
+     "heading": "CN-24 — Caja negra",
+     "text": "<p>Configurar Prueba123! y confirmarla</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Abre menú de operaciones</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "25",
+     "guid": "4f76f909-af1c-5d09-8916-1d35663aad19",
+     "code": "CN-25",
+     "heading": "CN-25 — Caja negra",
+     "text": "<p>Tras cerrar sesión, introducir contraseña incorrecta</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Contraseña incorrecta.»; menú inaccesible</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "26",
+     "guid": "cc6b5f9c-24d3-5ae7-930d-46545e420ab7",
+     "code": "CN-26",
+     "heading": "CN-26 — Caja negra",
+     "text": "<p>Introducir contraseña correcta y después cerrar sesión</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Menú al ingresar; pantalla de acceso al salir</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "27",
+     "guid": "6fe9eb03-8f9a-58e0-8ab8-af2134c5451f",
+     "code": "CN-27",
+     "heading": "CN-27 — Caja negra",
+     "text": "<p>Con sesión abierta, enviar la aplicación a segundo plano y volver</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Pantalla de acceso; base cerrada y datos no visibles</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "28",
+     "guid": "3bd1194b-6c99-5dfa-94be-989581b2bcd0",
+     "code": "CN-28",
+     "heading": "CN-28 — Caja negra",
+     "text": "<p>Intentar configurar una contraseña de 129 caracteres</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«La contraseña no puede superar 128 caracteres.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "29",
+     "guid": "ce7c7b58-eef4-5c17-877b-d942d4364aff",
+     "code": "CN-29",
+     "heading": "CN-29 — Caja negra",
+     "text": "<p>Registrar nombres con caracteres no admitidos o más de 80 caracteres</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>Mensaje específico; no insertar paciente</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-1"
+      ]
+     }
+    },
+    {
+     "id": "30",
+     "guid": "92a08410-6bf6-5e21-8efa-26b9e3c9e30e",
+     "code": "CN-30",
+     "heading": "CN-30 — Caja negra",
+     "text": "<p>Superar 500 caracteres en motivo o 1.000 en diagnóstico/tratamiento</p>",
+     "ttype": "Caja negra",
+     "expected": "<p>«Uno de los textos supera la longitud permitida.»; no insertar consulta</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "31",
+     "guid": "54a0328f-118b-5fd2-83c7-bc15dbaac345",
+     "code": "SEG-01",
+     "heading": "SEG-01 — Seguridad",
+     "text": "<p>Cerrar sesión y reiniciar app; intentar acceder sin contraseña</p>",
+     "ttype": "Seguridad",
+     "expected": "<p>Pantalla de acceso; datos no visibles</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "32",
+     "guid": "39bdd38f-37cd-5b80-8784-0c662a696741",
+     "code": "SEG-02",
+     "heading": "SEG-02 — Seguridad",
+     "text": "<p>En dispositivo de prueba autorizado, obtener copia de patients.db mediante un entorno de depuración apropiado; intentar abrirla con SQLite sin clave</p>",
+     "ttype": "Seguridad",
+     "expected": "<p>No se pueden consultar tablas ni datos sin clave SQLCipher</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "33",
+     "guid": "a04a9c77-cc3c-5a99-81d8-c8014d0dcb86",
+     "code": "SEG-03",
+     "heading": "SEG-03 — Seguridad",
+     "text": "<p>Inspeccionar manifiesto, logs y registro de FlutterSecureStorage en dispositivo de prueba</p>",
+     "ttype": "Seguridad",
+     "expected": "<p>Respaldo deshabilitado; sin datos médicos ni claves en logs; contraseña no almacenada en texto recuperable</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "34",
+     "guid": "d754dd19-87c2-51e9-9100-9914206e4be4",
+     "code": "SEG-04",
+     "heading": "SEG-04 — Seguridad",
+     "text": "<p>Con el APK release, intentar captura de pantalla y observar miniatura de aplicaciones recientes en pantallas autenticadas</p>",
+     "ttype": "Seguridad",
+     "expected": "<p>Android bloquea captura y contenido reciente mediante FLAG_SECURE</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "35",
+     "guid": "4823e345-3dc8-5e44-ba81-b2e2ad39872f",
+     "code": "SEG-05",
+     "heading": "SEG-05 — Seguridad",
+     "text": "<p>Abrir sesión, enviar la app a segundo plano y volver</p>",
+     "ttype": "Seguridad",
+     "expected": "<p>La sesión se bloquea y requiere nuevamente la contraseña</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-5"
+      ]
+     }
+    },
+    {
+     "id": "36",
+     "guid": "cd3fb1b1-a4b0-5acf-9532-9b19067d73c2",
+     "code": "PERF-01",
+     "heading": "PERF-01 — Rendimiento",
+     "text": "<p>Registrar paciente: CI diferente por repetición</p>",
+     "ttype": "Rendimiento",
+     "expected": "<p>&lt; 2.000 ms</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "37",
+     "guid": "e286714d-783a-51f2-ba0a-6db91cb58846",
+     "code": "PERF-02",
+     "heading": "PERF-02 — Rendimiento",
+     "text": "<p>Buscar paciente: CI exacta y nombre parcial alternados</p>",
+     "ttype": "Rendimiento",
+     "expected": "<p>&lt; 2.000 ms</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "38",
+     "guid": "9e5c6b3e-8fa1-5b94-91bc-ad36d04be598",
+     "code": "PERF-03",
+     "heading": "PERF-03 — Rendimiento",
+     "text": "<p>Registrar consulta: Paciente existente, datos válidos</p>",
+     "ttype": "Rendimiento",
+     "expected": "<p>&lt; 2.000 ms</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "39",
+     "guid": "510f74c8-12ec-566d-903f-6c43ab7f1891",
+     "code": "PERF-04",
+     "heading": "PERF-04 — Rendimiento",
+     "text": "<p>Consultar historial: Paciente con 50 consultas</p>",
+     "ttype": "Rendimiento",
+     "expected": "<p>&lt; 2.000 ms</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-6"
+      ]
+     }
+    },
+    {
+     "id": "40",
+     "guid": "181b0983-ddcf-58a0-9bbd-0b427ce01584",
+     "code": "CB-B01",
+     "heading": "CB-B01 — Caja blanca",
+     "text": "<p>Camino 1-2-3-16: &quot;   &quot;</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por criterio vacío; no llamar repositorio</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "41",
+     "guid": "50630956-7b20-55dc-acbc-656ef159e323",
+     "code": "CB-B02",
+     "heading": "CB-B02 — Caja blanca",
+     "text": "<p>Camino 1-2-4-5-6-7-16: &quot;12&quot;</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por CI inválida; no llamar repositorio</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "42",
+     "guid": "e1696df8-55ec-5432-bcbc-650afa112868",
+     "code": "CB-B03",
+     "heading": "CB-B03 — Caja blanca",
+     "text": "<p>Camino 1-2-4-5-6-8-13-15-16: &quot;1234567&quot;, repositorio devuelve A</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>Normalizar; llamar searchByCi; devolver A</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "43",
+     "guid": "d6da3529-0623-5758-ae0f-9a0161e67ae2",
+     "code": "CB-B04",
+     "heading": "CB-B04 — Caja blanca",
+     "text": "<p>Camino 1-2-4-9-11-16: criterio alfabético de 81 caracteres</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por longitud; no llamar repositorio</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "44",
+     "guid": "4016450d-6f3a-519c-b96e-1635131fcd91",
+     "code": "CB-B05",
+     "heading": "CB-B05 — Caja blanca",
+     "text": "<p>Camino 1-2-4-9-10-11-16: &quot;Ana@&quot;</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por patrón inválido; no llamar repositorio</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "45",
+     "guid": "543898a7-ee9a-5652-a4ab-a7a812c1cbde",
+     "code": "CB-B06",
+     "heading": "CB-B06 — Caja blanca",
+     "text": "<p>Camino 1-2-4-9-10-12-13-15-16: &quot;Ana&quot;, repositorio devuelve A</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>Llamar searchByName; devolver A</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "46",
+     "guid": "ad1419e1-ee8e-594f-a044-304c1bc3df86",
+     "code": "CB-B07",
+     "heading": "CB-B07 — Caja blanca",
+     "text": "<p>Camino 1-2-4-9-10-12-13-14-16: &quot;SinCoincidenciaXYZ&quot;, repositorio devuelve []</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>Retornar lista vacía</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-2"
+      ]
+     }
+    },
+    {
+     "id": "47",
+     "guid": "11d15506-4b4c-5c0a-879d-8491dce4d46b",
+     "code": "CB-C01",
+     "heading": "CB-C01 — Caja blanca",
+     "text": "<p>Camino 1-2-3-20: patientId inexistente</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException «El paciente no existe.»; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "48",
+     "guid": "2107e506-10eb-50d3-9e5d-01c01b6f9cce",
+     "code": "CB-C02",
+     "heading": "CB-C02 — Caja blanca",
+     "text": "<p>Camino 1-2-4-5-20: reason = espacios</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por motivo; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "49",
+     "guid": "4a445d4b-f436-52c9-b20b-9c297237bf26",
+     "code": "CB-C03",
+     "heading": "CB-C03 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-7-20: diagnosis vacío</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por diagnóstico; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "50",
+     "guid": "cfe894fe-81d7-5c69-b8f9-66ac33ac694e",
+     "code": "CB-C04",
+     "heading": "CB-C04 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-9-20: treatment vacío</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por tratamiento; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "51",
+     "guid": "4ff35f64-e80b-50f3-8a72-6dcc9ec05d2c",
+     "code": "CB-C05",
+     "heading": "CB-C05 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-13-20: motivo de 501 caracteres</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por longitud; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "52",
+     "guid": "aa619ee9-b759-5dda-abcc-8d9aeea0bfcf",
+     "code": "CB-C06",
+     "heading": "CB-C06 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-13-20: diagnóstico de 1.001 caracteres</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por longitud; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "53",
+     "guid": "3fdb40cb-7723-541b-9d01-c3d72d810109",
+     "code": "CB-C07",
+     "heading": "CB-C07 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-12-13-20: tratamiento de 1.001 caracteres</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException por longitud; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "54",
+     "guid": "d8b250b4-026f-5569-8216-c277a81fb8f4",
+     "code": "CB-C08",
+     "heading": "CB-C08 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-12-14-16-20: date = mañana</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException «Fecha de consulta inválida.»; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "55",
+     "guid": "2d65c509-4eea-5604-b232-c96c17f1d3b8",
+     "code": "CB-C09",
+     "heading": "CB-C09 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-12-14-15-16-20: date = 1899-12-31</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException «Fecha de consulta inválida.»; sin insert</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "56",
+     "guid": "69d59b3a-8111-54f9-b104-84f8bc2c7046",
+     "code": "CB-C10",
+     "heading": "CB-C10 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-12-14-15-17-18-20: datos válidos; insert devuelve 1</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>Retornar ID 1; insert con datos normalizados</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    },
+    {
+     "id": "57",
+     "guid": "677c0107-a85d-501b-b6a1-70f9dc3d94a9",
+     "code": "CB-C11",
+     "heading": "CB-C11 — Caja blanca",
+     "text": "<p>Camino 1-2-4-6-8-10-11-12-14-15-17-19-20: datos válidos; insert lanza DatabaseException</p>",
+     "ttype": "Caja blanca",
+     "expected": "<p>AppException «No se pudo guardar la consulta.»</p>",
+     "status": "PASS",
+     "links": {
+      "verification": [
+       "REQ-3"
+      ]
+     }
+    }
+   ],
+   "views": {
+    "Trazabilidad": {
+     "default": true,
+     "columns": [
+      {
+       "columnId": "id",
+       "width": 80
+      },
+      {
+       "columnId": "code",
+       "width": 90
+      },
+      {
+       "columnId": "description",
+       "width": 380
+      },
+      {
+       "columnId": "ttype",
+       "width": 110
+      },
+      {
+       "columnId": "expected",
+       "width": 260
+      },
+      {
+       "columnId": "status",
+       "width": 90
+      },
+      {
+       "templateColumnId": "3795edae-8b91-5f08-a09d-c782c56aad72",
+       "width": 260
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "hierarchy": [
+  "REQ",
+  "UC",
+  "CLS",
+  "TESTS"
+ ],
+ "attachments": {},
+ "traceability": {
+  "implementation": {
+   "name": "Implementación",
+   "source": "Implementa",
+   "target": "Es implementado por"
+  },
+  "satisfaction": {
+   "name": "Satisfacción",
+   "source": "Satisface",
+   "target": "Es satisfecho por"
+  },
+  "verification": {
+   "name": "Verificación",
+   "source": "Verifica",
+   "target": "Es verificado por"
+  }
+ },
+ "metadata": {
+  "format": "2.20"
+ }
+}

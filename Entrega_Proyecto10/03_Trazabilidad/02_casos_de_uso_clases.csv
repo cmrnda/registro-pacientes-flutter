@@ -1,0 +1,7 @@
+﻿Caso de uso;PatientRegistryApp;LoginScreen;HomeScreen;PatientFormScreen;PatientSearchScreen;ConsultationFormScreen;HistoryScreen;AuthService;PatientService;ConsultationService;PatientRepository;ConsultationRepository;DatabaseService;Patient;MedicalConsultation;MainActivity
+CU-00;X;X;;;;;;X;;;;;X;;;
+CU-01;;;X;X;;;;;X;;X;;X;X;;
+CU-02;;;X;;X;;;;X;;X;;X;X;;
+CU-03;;;X;;X;X;;;;X;X;X;X;X;X;
+CU-04;;;X;;X;;X;;;X;X;X;X;X;X;
+CU-05;X;;X;;;;;;;;;;X;;;X

@@ -1,0 +1,1326 @@
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  code_assets 1.2.1 (2.2.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  hooks 2.0.2 (2.2.0 available)
+  intl 0.20.2 (0.20.3 available)
+  js 0.6.7 (0.7.2 available)
+  matcher 0.12.18 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  platform 3.1.6 (3.2.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  sqflite_common 2.5.8 (2.5.17 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.6.1+1 available)
+  test_api 0.7.9 (0.7.16 available)
+  vector_math 2.2.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+24 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleProfile'...                           39,0s
+√ Built build\app\outputs\flutter-apk\app-profile.apk (49.8MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...         3,4s
+I/BufferQueueProducer(19142): [SurfaceView[bo.edu.umsa.registro_pacientes/bo.edu.umsa.registro_pacientes.MainActivity]#1(BLAST Consumer)1](id:4ac600000001,api:1,p:19142,c:19142) disconnect: api 1
+I/BufferQueueProducer(19142): [SurfaceView[bo.edu.umsa.registro_pacientes/bo.edu.umsa.registro_pacientes.MainActivity]#1(BLAST Consumer)1](id:4ac600000001,api:0,p:-1,c:19142) connect: api=1 producerControlledByApp=true
+I/Choreographer(19142): Skipped 88 frames!  The application may be doing too much work on its main thread.
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:56250/nYjldHXu8u4=/
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+I/AwareBitmapCacher(19142): init lrucache size: 2097152 pid=19142
+V/Resource(19142): printErrorResource, maybe not an error because module has entative action to load resource.
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+VMServiceFlutterDriver: Isolate found with number: 1704483701313919
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+VMServiceFlutterDriver: Isolate 1704483701313919 is runnable.
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+I/flutter (19142): 00:00 +0: RNF2 — mediciones de rendimiento
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+I/AGPService(19142): AGPServiceClient ConnectLocked
+W/ViewTreeObserver(19142): onPreDraw return false io.flutter.embedding.android.FlutterActivityAndFragmentDelegate$2@29f751d
+I/HwForceDarkManager(19142): setAllowedHwForceDark:false package:bo.edu.umsa.registro_pacientes mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+W/Parcel  (19142): Expecting binder but got null!
+I/HwViewRootImpl(19142): removeInvalidNode jank list is null
+VMServiceFlutterDriver: Connected to Flutter application.
+I/VRI[MainActivity](19142): send MSG_WINDOW_FOCUS_CHANGED msg
+I/PointerIcon(19142): Pointer cache recompute key = bo.edu.umsa.registro_pacientes
+D/DecorView(19142): showOrHideHighlightView: hasFocus=true; winMode=1; isMrgNull=true
+W/InputMethodManager(19142): startInputReason = 1
+W/InputMethodManager(19142): startInputReason = 6
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f4b80
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f4cc0
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f6660
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f4ae0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f4ae0
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f49a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f49a0
+D/ProfileInstaller(19142): Installing profile for bo.edu.umsa.registro_pacientes
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+I/SQLiteConnection(19142): Database keying operation returned:0
+I/VRI[MainActivity](19142): setLayoutParams: not fullscreen caller = android.view.WindowManagerGlobal.updateViewLayout:519 android.view.WindowManagerImpl.updateViewLayout:182 android.app.Activity.onWindowAttributesChanged:4251 android.view.Window.dispatchWindowAttributesChanged:1375 com.android.internal.policy.PhoneWindow.dispatchWindowAttributesChanged:3356 com.android.internal.policy.HwPhoneWindow.updateLayoutParamsColor:243 com.android.internal.policy.PhoneWindow.setNavigationBarColor:4184 io.flutter.plugin.platform.PlatformPlugin.setSystemChromeSystemUIOverlayStyle:514 io.flutter.plugin.platform.PlatformPlugin.access$700:36 io.flutter.plugin.platform.PlatformPlugin$1.setSystemUiOverlayStyle:123 
+I/DecorView[](19142):  old windowMode:1 new windoMode:1
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f4c20
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f4680 count: 4
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f44a0
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f6a20
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f6980
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6660 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6660
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f4cc0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f4cc0
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f4b80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f4b80
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f4680
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+I/SQLiteConnection(19142): Database keying operation returned:0
+W/istro_pacientes(19142): JNI critical lock held for 416.650ms on Thread[11,tid=19294,Runnable,Thread*=0xb40000788ca62c00,peer=0x209c268,"Sqflite"]
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c0a00
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f4c20 count: 4
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c0280
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c0d20
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c0140
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6980 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6980
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6a20 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6a20
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f44a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f44a0
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f4c20
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 5
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F....ID 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/HwViewRootImpl(19142): removeInvalidNode all the node in jank list is out of time
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007812950860
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a061fe0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+D/nativeloader(19142): Load libfluency_jni.so using system ns (caller=/system/framework/framework-magic.jar): ok
+W/libc    (19142): Access denied finding property "ro.vendor.display.anim_low_framerate_tag_set"
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0140 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0140
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0d20 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0d20
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0280 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0280
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375cb00 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375cb00
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f7c40
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af5800
+I/SurfaceControl(19142): SurfaceControl 0xb400007812950900
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000789a061fe0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a061fe0
+I/SurfaceControl(19142): nativeRelease 0xb400007812950860 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812950860
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c1a0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c1a0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f68e0
+I/SurfaceControl(19142): SurfaceControl 0xb40000780aa6ede0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007811af5800 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af5800
+I/SurfaceControl(19142): nativeRelease 0xb400007812950900 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812950900
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f7c40 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f7c40
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078337581e0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078337581e0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af3320
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af5940
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129507c0
+I/SurfaceControl(19142): nativeRelease 0xb40000780aa6ede0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780aa6ede0
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f68e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f68e0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb400007833758000 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007833758000
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007833758000
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062940
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007811af5940 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af5940
+I/SurfaceControl(19142): nativeRelease 0xb4000078129507c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129507c0
+I/SurfaceControl(19142): nativeRelease 0xb400007811af3320 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af3320
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f65c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f65c0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f67a0
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f6840
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af59e0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062940 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): nativeRelease 0xb400007833758000 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007833758000
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c49c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c49c0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291b480
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291b520
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6840 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6840
+I/SurfaceControl(19142): nativeRelease 0xb400007811af59e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af59e0
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f67a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f67a0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6700 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6700
+I/SurfaceControl(19142): SurfaceControl 0xb40000780a8b9b00
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129186e0
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f7ce0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000781291b520 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291b520
+I/SurfaceControl(19142): nativeRelease 0xb40000781291b480 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291b480
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6b60 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6b60
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129183c0
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291a300
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb4000078129186e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129186e0
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f7ce0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f7ce0
+I/SurfaceControl(19142): nativeRelease 0xb40000780a8b9b00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780a8b9b00
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375b2a0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375b2a0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129192c0
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291b200
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291a3a0
+I/SurfaceControl(19142): nativeRelease 0xb40000781291a300 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291a300
+I/SurfaceControl(19142): nativeRelease 0xb4000078129183c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129183c0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f7ce0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f7ce0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1ea0
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062940
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000781291b200 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291b200
+I/SurfaceControl(19142): nativeRelease 0xb40000781291a3a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291a3a0
+I/SurfaceControl(19142): nativeRelease 0xb4000078129192c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129192c0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb400007811af4c20 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af4c20
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918140
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c21c0
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062a80
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062940 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1ea0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1ea0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c4c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c4c0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062b20
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a0624e0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c21c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c21c0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062a80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062a80
+I/SurfaceControl(19142): nativeRelease 0xb400007812918140 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918140
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078a74f08c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078a74f08c0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1cc0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1d60
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129180a0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a0624e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a0624e0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062b20 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062b20
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb400007811af5440 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af5440
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/Hwaps   (19142): APS: EventAnalyzed: initAPS: version is 11.0.0.4
+D/Hwaps   (19142): Fpsrequest create,type:EXACTLY_IDENTIFY
+D/Hwaps   (19142): Fpsrequest create,type:EXACTLY_IDENTIFY
+D/Hwaps   (19142): Fpsrequest create,type:OPENGL_SETTING
+D/Hwaps   (19142): FpsController create
+D/Hwaps   (19142): APS: EventAnalyzed: reInitFpsPara :mBaseFps = 120; mMaxFps = 120
+I/flutter (19142): Some possible finders for the widgets at Instance of 'Offset':
+I/flutter (19142):   find.byType(Overlay)
+I/flutter (19142):   find.byType(AbsorbPointer)
+I/flutter (19142):   find.byType(Navigator)
+I/flutter (19142):   find.byType(FocusScope)
+I/flutter (19142):   find.byType(ScaffoldMessenger)
+I/flutter (19142):   find.byElementType(InheritedModelElement<Object>)
+D/Hwaps   (19142): APS: EventAnalyzed: registerCallbackInApsManagerService, mPkgName:bo.edu.umsa.registro_pacientes; result = false
+W/HwApsManager(19142): HwApsManagerService, registerCallback, start !
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c2080
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c2e40
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1d60 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1d60
+I/SurfaceControl(19142): nativeRelease 0xb4000078129180a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129180a0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1cc0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1cc0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f7d80 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f7d80
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4380
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af6200
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c21c0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c2e40 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c2e40
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c2080 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c2080
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c600 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c600
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af3000
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918e60
+I/SurfaceControl(19142): nativeRelease 0xb400007811af6200 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af6200
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c21c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c21c0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4380 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4380
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f6c00 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f6c00
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062a80
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): SurfaceControl 0xb40000780a8ad280
+I/SurfaceControl(19142): nativeRelease 0xb400007812918e60 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918e60
+I/SurfaceControl(19142): nativeRelease 0xb400007811af3000 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af3000
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f7d80 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f7d80
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb40000783375cd80
+I/SurfaceControl(19142): SurfaceControl 0xb40000783375b660
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062940 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): nativeRelease 0xb40000780a8ad280 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780a8ad280
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062a80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062a80
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb400007811af4860 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af4860
+I/SurfaceControl(19142): SurfaceControl 0xb40000783375c920
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918f00
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a0629e0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000783375b660 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375b660
+I/SurfaceControl(19142): nativeRelease 0xb40000783375cd80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375cd80
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0140 count: 7
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0140
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918460
+I/SurfaceControl(19142): SurfaceControl 0xb400007812919040
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007812918f00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918f00
+I/SurfaceControl(19142): nativeRelease 0xb40000789a0629e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a0629e0
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c920 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c920
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375cd80 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375cd80
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb40000783375c880
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291a3a0
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): nativeRelease 0xb400007812919040 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812919040
+I/SurfaceControl(19142): nativeRelease 0xb400007812918460 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918460
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1f40 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1f40
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129185a0
+I/SurfaceControl(19142): SurfaceControl 0xb40000781291a260
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000781291a3a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291a3a0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062940 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062940
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c880 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c880
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375cd80 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375cd80
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4740
+I/SurfaceControl(19142): SurfaceControl 0xb40000783375c240
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4920
+I/SurfaceControl(19142): nativeRelease 0xb40000781291a260 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000781291a260
+I/SurfaceControl(19142): nativeRelease 0xb4000078129185a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129185a0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c44c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c44c0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062a80
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4e20
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000783375c240 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375c240
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4920 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4920
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4740 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4740
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078a74f0780 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078a74f0780
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af58a0
+I/SurfaceControl(19142): SurfaceControl 0xb400007812919220
+I/SurfaceControl(19142): SurfaceControl 0xb40000780aa6fec0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4e20 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4e20
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062a80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062a80
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1e00 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1e00
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c2080
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1ae0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007812919220 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812919220
+I/SurfaceControl(19142): nativeRelease 0xb40000780aa6fec0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780aa6fec0
+I/SurfaceControl(19142): nativeRelease 0xb400007811af58a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af58a0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375b5c0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375b5c0
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af56c0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4100
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c3480
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1ae0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1ae0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c2080 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c2080
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c2b20 count: 7
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c2b20
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1fe0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c24e0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4100 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4100
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c3480 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c3480
+I/SurfaceControl(19142): nativeRelease 0xb400007811af56c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af56c0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb400007811af4fe0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af4fe0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129181e0
+I/SurfaceControl(19142): SurfaceControl 0xb40000780a8b9b00
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c19a0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c24e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c24e0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1fe0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1fe0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0dc0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0dc0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af33c0
+I/SurfaceControl(19142): SurfaceControl 0xb400007812919720
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000780a8b9b00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780a8b9b00
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c19a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c19a0
+I/SurfaceControl(19142): nativeRelease 0xb4000078129181e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129181e0
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1c20 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1c20
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af5620
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af5580
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a061e00
+I/SurfaceControl(19142): nativeRelease 0xb400007812919720 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812919720
+I/SurfaceControl(19142): nativeRelease 0xb400007811af33c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af33c0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1e00 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1e00
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918f00
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a060140
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007811af5580 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af5580
+I/SurfaceControl(19142): nativeRelease 0xb40000789a061e00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a061e00
+I/SurfaceControl(19142): nativeRelease 0xb400007811af5620 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af5620
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb400007811af4c20 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af4c20
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918500
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a0629e0
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129183c0
+I/SurfaceControl(19142): nativeRelease 0xb40000789a060140 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a060140
+I/SurfaceControl(19142): nativeRelease 0xb400007812918f00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918f00
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c28a0 count: 7
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c28a0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb400007812919860
+I/SurfaceControl(19142): SurfaceControl 0xb400007812919ea0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000789a0629e0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a0629e0
+I/SurfaceControl(19142): nativeRelease 0xb4000078129183c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078129183c0
+I/SurfaceControl(19142): nativeRelease 0xb400007812918500 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918500
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1a40 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1a40
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1e00
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a061e00
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c1a40
+I/SurfaceControl(19142): nativeRelease 0xb400007812919ea0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812919ea0
+I/SurfaceControl(19142): nativeRelease 0xb400007812919860 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812919860
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1fe0 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1fe0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c30c0
+I/SurfaceControl(19142): SurfaceControl 0xb400007811af44a0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb40000789a061e00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a061e00
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1a40 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1a40
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c1e00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c1e00
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb4000078a7411020 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078a7411020
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb40000789a062a80
+I/SurfaceControl(19142): SurfaceControl 0xb40000788c8f44a0
+I/SurfaceControl(19142): SurfaceControl 0xb40000780a8ae360
+I/SurfaceControl(19142): nativeRelease 0xb400007811af44a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007811af44a0
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c30c0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c30c0
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078a7411020 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078a7411020
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/istro_pacientes(19142): ApkAssets1 has N = 0
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/InputMethodManager(19142): startInputReason = 4
+I/InputMethodManager(19142): showSoftInput
+D/InputMethodManager(19142): showSoftInput() view=io.flutter.embedding.android.FlutterView{45d51e8 VFE...... .F...... 0,0-1200,1942 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:0
+I/InsetsController(19142): show(ime(), fromIme=true)
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c4060
+I/SurfaceControl(19142): SurfaceControl 0xb400007812918f00
+I/SurfaceControl(19142): nativeRelease 0xb40000788c8f44a0 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000788c8f44a0
+I/SurfaceControl(19142): nativeRelease 0xb40000780a8ae360 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000780a8ae360
+I/SurfaceControl(19142): nativeRelease 0xb40000789a062a80 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000789a062a80
+E/RtgSchedIpcFile(19142): RtgSchedIpcFile failed to open /proc/19142/rtg
+I/RmeSchedManager(19142): init Rme, version is: v1.0
+E/RtgSchedIpcFile(19142): setCommandByIoctl not opened
+D/RtgSched(19142): resetRtgSchedHandle failed enable:1
+I/SurfaceControl(19142): nativeRelease 0xb40000783375cd80 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb40000783375cd80
+I/SurfaceControl(19142): SurfaceControl 0xb4000078338c2a80
+I/SurfaceControl(19142): SurfaceControl 0xb40000780a8b7800
+I/SurfaceControl(19142): SurfaceControl 0xb4000078129180a0
+I/PhoneWindow(19142): REFRESH_STATUS_BAR_ATTRS OnContentApplyWindowInsetsListener has SYSTEM_UI_LAYOUT_FLAGS
+I/SurfaceControl(19142): nativeRelease 0xb400007812918f00 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb400007812918f00
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c4060 count: 2
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c4060
+W/InputMethodManager(19142): startInputReason = 4
+I/SurfaceControl(19142): nativeRelease 0xb4000078338c0140 count: 5
+I/SurfaceControl(19142): ~SurfaceControl 0xb4000078338c0140
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+W/OnBackInvokedCallback(19142): OnBackInvokedCallback is not enabled for the application.
+W/OnBackInvokedCallback(19142): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/flutter (19142): 11:34 +1: (tearDownAll)
+I/flutter (19142): 11:34 +2: All tests passed!
+All tests passed.
