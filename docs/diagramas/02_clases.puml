@@ -1,0 +1,157 @@
+@startuml clases
+' Clases reales de lib/ (commit base 446cbe6 + correcciones locales). Se omiten widgets de Flutter.
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+hide empty members
+
+package "Presentación (lib/screens)" {
+  class PatientRegistryApp
+  class _PatientRegistryAppState {
+    - _db : DatabaseService
+    - _auth : AuthService
+    - _patients : PatientService
+    - _consultations : ConsultationService
+    - _unlocked : bool
+    + initState() : void
+    + dispose() : void
+    + didChangeAppLifecycleState(state : AppLifecycleState) : void
+    - _unlock(key : String) : Future<void>
+    - _logout() : Future<void>
+  }
+  class LoginScreen {
+    + auth : AuthService
+    + onUnlock : Future<void> Function(String)
+  }
+  class HomeScreen {
+    + patients : PatientService
+    + consultations : ConsultationService
+    + onLogout : Future<void> Function()
+    - _registerPatient(context) : Future<void>
+    - _search(context, purpose : SearchPurpose) : Future<void>
+  }
+  class PatientFormScreen {
+    + service : PatientService
+  }
+  class PatientSearchScreen {
+    + service : PatientService
+    + purpose : SearchPurpose
+  }
+  class ConsultationFormScreen {
+    + patient : Patient
+    + service : ConsultationService
+  }
+  class HistoryScreen {
+    + patient : Patient
+    + service : ConsultationService
+  }
+  enum SearchPurpose {
+    view
+    consultation
+    history
+  }
+}
+
+package "Lógica (lib/services)" {
+  class PatientService {
+    - _repository : PatientRepository
+    + {static} ciPattern : RegExp
+    + registerPatient(patient : Patient) : Future<int>
+    + searchPatients(input : String) : Future<List<Patient>>
+  }
+  class ConsultationService {
+    - _repository : ConsultationRepository
+    - _patients : PatientRepository
+    + registerConsultation(patientId : int, date : DateTime, reason : String, diagnosis : String, treatment : String) : Future<int>
+    + getPatientHistory(patientId : int) : Future<List<MedicalConsultation>>
+  }
+  class AuthService {
+    - _storage : FlutterSecureStorage
+    + isConfigured() : Future<bool>
+    + configure(password : String) : Future<String>
+    + unlock(password : String) : Future<String>
+    - _save(password, salt, databaseKey) : Future<void>
+  }
+  class AppException {
+    + message : String
+  }
+}
+
+package "Persistencia (lib/data)" {
+  class PatientRepository {
+    - _database : DatabaseService
+    + insert(patient : Patient) : Future<int>
+    + existsByCi(ci : String) : Future<bool>
+    + existsById(id : int) : Future<bool>
+    + searchByCi(ci : String) : Future<List<Patient>>
+    + searchByName(name : String) : Future<List<Patient>>
+  }
+  class ConsultationRepository {
+    - _database : DatabaseService
+    + insert(c : MedicalConsultation) : Future<int>
+    + findByPatient(patientId : int) : Future<List<MedicalConsultation>>
+  }
+  class DatabaseService {
+    - _database : Database?
+    + database : Database
+    + open(key : String) : Future<void>
+    + close() : Future<void>
+  }
+}
+
+package "Modelo (lib/models)" {
+  class Patient {
+    + id : int?
+    + ci : String
+    + firstName : String
+    + lastName : String
+    + birthDate : DateTime
+    + phone : String
+    + fullName : String
+    + toMap() : Map<String, Object?>
+    + {static} fromMap(map) : Patient
+  }
+  class MedicalConsultation {
+    + id : int?
+    + patientId : int
+    + date : DateTime
+    + reason : String
+    + diagnosis : String
+    + treatment : String
+    + toMap() : Map<String, Object?>
+    + {static} fromMap(map) : MedicalConsultation
+  }
+}
+
+PatientRegistryApp ..> _PatientRegistryAppState : createState()
+_PatientRegistryAppState --> "1" DatabaseService
+_PatientRegistryAppState --> "1" AuthService
+_PatientRegistryAppState --> "1" PatientService
+_PatientRegistryAppState --> "1" ConsultationService
+_PatientRegistryAppState ..> LoginScreen
+_PatientRegistryAppState ..> HomeScreen
+LoginScreen --> "1" AuthService
+HomeScreen --> "1" PatientService
+HomeScreen --> "1" ConsultationService
+HomeScreen ..> PatientFormScreen
+HomeScreen ..> PatientSearchScreen
+HomeScreen ..> ConsultationFormScreen
+HomeScreen ..> HistoryScreen
+PatientFormScreen --> "1" PatientService
+PatientSearchScreen --> "1" PatientService
+PatientSearchScreen --> "1" SearchPurpose
+ConsultationFormScreen --> "1" ConsultationService
+ConsultationFormScreen --> "1" Patient
+HistoryScreen --> "1" ConsultationService
+HistoryScreen --> "1" Patient
+PatientService --> "1" PatientRepository
+ConsultationService --> "1" ConsultationRepository
+ConsultationService --> "1" PatientRepository
+PatientRepository --> "1" DatabaseService
+ConsultationRepository --> "1" DatabaseService
+PatientRepository ..> Patient
+ConsultationRepository ..> MedicalConsultation
+PatientService ..> AppException : <<throws>>
+ConsultationService ..> AppException : <<throws>>
+AuthService ..> AppException : <<throws>>
+Patient "1" -- "0..*" MedicalConsultation : patientId >
+@enduml

@@ -8,12 +8,23 @@
 
 **Plataforma:** Android — Flutter / Dart
 
-**Versión del software analizado:** 1.0.0+1, commit `28f68ac` de la rama `main`
+**Versión del software analizado:** 1.0.0+1, rama `main` — commit `446cbe6` más la corrección `fix: open encrypted database on Android` (sección 12)
 
 **Repositorio:** <https://github.com/cmrnda/registro-pacientes-flutter> (visibilidad pública autorizada)
 
-**Fecha de corte:** 8 de diciembre de 2026
-**Estado:** código y documentación sincronizados; análisis estático y compilación release verificados; ejecución en Android y casos de prueba pendientes.
+**Fecha de corte:** 9 de diciembre de 2026
+
+**Estado:** código y documentación sincronizados; análisis estático y compilación release verificados; aplicación ejecutada en un dispositivo Android físico con cuatro casos de caja negra superados y evidencias en `docs/capturas/`; el resto de casos, las pruebas de caja blanca y la medición de RNF2 siguen pendientes.
+
+**Artefactos de entrega en el repositorio:**
+
+| Carpeta / archivo | Contenido |
+|---|---|
+| `Documentacion_Proyecto_10.md` | Este informe (requerimientos, casos de uso, clases, trazabilidad, pruebas, McCabe). |
+| `docs/diagramas/*.puml` | Fuentes PlantUML: casos de uso, clases, secuencias de búsqueda y consulta, actividades y despliegue. |
+| `docs/diagramas/08_mccabe_busqueda.*`, `09_mccabe_consulta.*` | Grafos de flujo de McCabe (`.dot`, `.svg`, `.png`). |
+| `docs/trazabilidad/*.csv` | Seis matrices de trazabilidad listas para Excel o para importar en ReqView. |
+| `docs/capturas/*.png` | Evidencias de ejecución en Android (9/12/2026). |
 
 ## 1. Introducción y alcance
 
@@ -29,11 +40,14 @@ El sistema permite registrar pacientes, buscarlos, registrar consultas médicas 
 
 - `84c94af` — implementación inicial del sistema de registro de pacientes.
 - `28f68ac` — fortalecimiento de confidencialidad, validaciones y formularios.
+- `c635dec`, `4309bbb` — primera versión de esta documentación y normalización de formato.
+- `446cbe6` — registro en consola (solo compilaciones debug) de los fallos al abrir el acceso seguro, para diagnosticar el defecto DEF-01.
+- Corrección posterior (sección 12): apertura de la base cifrada en Android (`rawQuery` para `PRAGMA secure_delete`) y `FLAG_SECURE` limitado a compilaciones no depurables para poder capturar evidencias.
 - `flutter analyze` — finalizado sin problemas.
 - `flutter build apk --release` — finalizado correctamente en 53,2 s.
 - APK generado: `build/app/outputs/flutter-apk/app-release.apk` (65.182.963 bytes).
 - SHA-256 del APK: `B7E6268C606DBF140354572C158815367C9FB071DCD62072CE1CDDF1549F6068`.
-- No se ejecutó la aplicación porque el entorno no dispone de dispositivo ni AVD Android. La compilación no sustituye las pruebas funcionales ni la medición de RNF2.
+- El 9/12/2026 la compilación debug se ejecutó en un dispositivo Android físico (sin SIM). Se verificó el acceso inicial, el registro y la búsqueda de un paciente ficticio y la apertura del formulario de consulta (sección 8). La compilación y estas ejecuciones no sustituyen el resto de pruebas ni la medición de RNF2.
 
 ## 2. Requerimientos
 
@@ -82,7 +96,7 @@ flowchart LR
     E -. "«include»" .-> C
 ```
 
-*Diagrama de casos de uso en notación UML simplificada con Mermaid. La inclusión indica que los flujos de consulta e historial reutilizan la búsqueda para seleccionar al paciente. El acceso es precondición de los cuatro casos principales.*
+*Fuente PlantUML: `docs/diagramas/01_casos_de_uso.puml`. Secuencias complementarias: `03_secuencia_busqueda.puml` y `04_secuencia_consulta.puml`. Diagrama de casos de uso en notación UML simplificada con Mermaid. La inclusión indica que los flujos de consulta e historial reutilizan la búsqueda para seleccionar al paciente. El acceso es precondición de los cuatro casos principales.*
 
 ### CU-00 — Acceder al sistema (RNF1)
 
@@ -259,7 +273,7 @@ classDiagram
     Patient "1" -- "0..*" MedicalConsultation : patientId
 ```
 
-*Vista de clases relevantes para los requerimientos. Se omiten widgets reutilizables, clases de estado de formularios y tipos de Flutter por legibilidad. Los métodos de repositorio se presentan abreviados. Los IDs de las entidades son `int?` en Dart hasta que exista registro persistido; el vínculo de consulta a paciente es obligatorio (`int patientId`).*
+*Fuente PlantUML equivalente y más detallada (tipos de parámetros y retorno, enum `SearchPurpose`, `AppException`, multiplicidades): `docs/diagramas/02_clases.puml`. Vista de clases relevantes para los requerimientos. Se omiten widgets reutilizables, clases de estado de formularios y tipos de Flutter por legibilidad. Los métodos de repositorio se presentan abreviados. Los IDs de las entidades son `int?` en Dart hasta que exista registro persistido; el vínculo de consulta a paciente es obligatorio (`int patientId`).*
 
 ### Modelo de datos
 
@@ -297,6 +311,8 @@ La tabla `patients` posee CI única e índice de nombres; `consultations` posee 
 | RNF1 | CU-00, CU-05 | LoginScreen, HomeScreen, PatientRegistryApp | AuthService.configure, unlock, _save; _PatientRegistryAppState._unlock, _logout, didChangeAppLifecycleState | FlutterSecureStorage; DatabaseService.open, close; MainActivity/FLAG_SECURE | CN-22–28; SEG-01–05 |
 | RNF2 | CU-01–04 | Formularios, búsqueda e historial | PatientService; ConsultationService | PatientRepository; ConsultationRepository; DatabaseService (índices) | PERF-01–04 |
 
+Las matrices separadas exigidas por el taller (requerimientos–casos de uso, casos de uso–clases, requerimientos–clases, requerimientos–métodos, requerimientos–pruebas y matriz integral) están en `docs/trazabilidad/` como CSV con separador `;` y codificación UTF-8 con BOM, para abrirse directamente en Excel o importarse en ReqView.
+
 **Trazabilidad inversa:** cada caso funcional CU-01–04 corresponde a RF1–4 respectivamente. Los casos CU-00 y CU-05 existen como soporte de RNF1. No se asignan requisitos ficticios a componentes técnicos.
 
 ## 6. Plan de pruebas de caja negra
@@ -313,14 +329,14 @@ La tabla `patients` posee CI única e índice de nombres; `consultations` posee 
 
 | ID | Req. | Entrada / acción (sesión abierta salvo acceso) | Resultado esperado | Estado |
 |---|---|---|---|---|
-| CN-01 | RF1 | Registrar A con datos válidos y CI aún no registrada | «Paciente registrado correctamente.»; A buscable | Pendiente |
+| CN-01 | RF1 | Registrar A con datos válidos y CI aún no registrada | «Paciente registrado correctamente.»; A buscable | PASS (9/12) — `04-paciente-registrado.png` |
 | CN-02 | RF1 | Registrar A nuevamente | «Ya existe un paciente con esa cédula.»; no duplicar | Pendiente |
 | CN-03 | RF1 | CI `1234` con demás datos válidos | «Cédula de identidad inválida.» | Pendiente |
 | CN-04 | RF1 | Nombre vacío; demás datos válidos y CI nueva | «Completa nombres y apellidos.» | Pendiente |
 | CN-05 | RF1 | Teléfono `123456`; demás datos válidos | «Teléfono inválido.» | Pendiente |
 | CN-06 | RF1 | Intentar guardar sin elegir nacimiento | «Selecciona la fecha de nacimiento.» | Pendiente |
 | CN-07 | RF1 | CI `12345` y teléfono `1234567`; datos restantes válidos, CI nueva | Registro permitido (límites inferiores) | Pendiente |
-| CN-08 | RF2 | Buscar `1234567` con A existente | Mostrar A | Pendiente |
+| CN-08 | RF2 | Buscar `1234567` con A existente | Mostrar A | PASS (9/12) — `05-busqueda-resultado.png` |
 | CN-09 | RF2 | Buscar `Ana` | Mostrar A por coincidencia de nombre | Pendiente |
 | CN-10 | RF2 | Buscar `Prueba` | Mostrar A por apellido | Pendiente |
 | CN-11 | RF2 | Buscar tres espacios | «Ingresa una cédula, nombre o apellido.» | Pendiente |
@@ -330,13 +346,13 @@ La tabla `patients` posee CI única e índice de nombres; `consultations` posee 
 | CN-15 | RF3 | Seleccionar A, motivo vacío, demás válidos | «Ingresa el motivo de consulta.» | Pendiente |
 | CN-16 | RF3 | Diagnóstico vacío, demás válidos | «Ingresa el diagnóstico.» | Pendiente |
 | CN-17 | RF3 | Tratamiento vacío, demás válidos | «Ingresa el tratamiento.» | Pendiente |
-| CN-18 | RF3 | Intentar seleccionar una fecha futura en selector | No debe permitir seleccionar un día posterior al actual | Pendiente |
+| CN-18 | RF3 | Intentar seleccionar una fecha futura en selector | No debe permitir seleccionar un día posterior al actual | PASS (9/12) — `03-fecha-dialogo.png` |
 | CN-19 | RF4 | Con A1 y A2 registradas, consultar A | Mostrar A2 antes de A1 | Pendiente |
 | CN-20 | RF4 | Registrar B sin consultas; consultar B | «No hay consultas registradas.» | Pendiente |
 | CN-21 | RF4 | Cerrar app, abrir, desbloquear y consultar A | Persisten A1/A2; no aparecen consultas de otros pacientes | Pendiente |
 | CN-22 | RNF1 | Primer acceso, contraseña `1234567` y confirmación igual | «Usa al menos 8 caracteres.» | Pendiente |
 | CN-23 | RNF1 | Contraseña inicial y confirmación distintas | «Las contraseñas no coinciden.» | Pendiente |
-| CN-24 | RNF1 | Configurar `Prueba123!` y confirmarla | Abre menú de operaciones | Pendiente |
+| CN-24 | RNF1 | Configurar `Prueba123!` y confirmarla | Abre menú de operaciones | PASS (9/12) — `02-menu-principal.png` |
 | CN-25 | RNF1 | Tras cerrar sesión, introducir contraseña incorrecta | «Contraseña incorrecta.»; menú inaccesible | Pendiente |
 | CN-26 | RNF1 | Introducir contraseña correcta y después cerrar sesión | Menú al ingresar; pantalla de acceso al salir | Pendiente |
 | CN-27 | RNF1 | Con sesión abierta, enviar la aplicación a segundo plano y volver | Pantalla de acceso; base cerrada y datos no visibles | Pendiente |
@@ -359,7 +375,7 @@ La tabla `patients` posee CI única e índice de nombres; `consultations` posee 
 | SEG-01 | Cerrar sesión y reiniciar app; intentar acceder sin contraseña | Pantalla de acceso; datos no visibles | Pendiente |
 | SEG-02 | En dispositivo de prueba autorizado, obtener copia de `patients.db` mediante un entorno de depuración apropiado; intentar abrirla con SQLite sin clave | No se pueden consultar tablas ni datos sin clave SQLCipher | Pendiente |
 | SEG-03 | Inspeccionar manifiesto, logs y registro de `FlutterSecureStorage` en dispositivo de prueba | Respaldo deshabilitado; sin datos médicos ni claves en logs; contraseña no almacenada en texto recuperable | Pendiente |
-| SEG-04 | Intentar captura de pantalla y observar miniatura de aplicaciones recientes en pantallas autenticadas | Android bloquea captura y contenido reciente mediante `FLAG_SECURE` | Pendiente |
+| SEG-04 | Con el **APK release**, intentar captura de pantalla y observar miniatura de aplicaciones recientes en pantallas autenticadas | Android bloquea captura y contenido reciente mediante `FLAG_SECURE` | Pendiente (las capturas de `docs/capturas/` proceden de la compilación debug, que no aplica `FLAG_SECURE`) |
 | SEG-05 | Abrir sesión, enviar la app a segundo plano y volver | La sesión se bloquea y requiere nuevamente la contraseña | Pendiente |
 
 **Observación de seguridad del código:** `AuthService` ya no guarda la contraseña en texto recuperable. Almacena sal aleatoria, verificador PBKDF2-HMAC-SHA256 (100.000 iteraciones), parámetros de derivación y `dbKey` dentro de `FlutterSecureStorage`; la derivación se ejecuta en un isolate para no bloquear la interfaz. Existe migración del registro heredado después de una autenticación correcta. La base usa SQLCipher y `secure_delete`; Android deshabilita respaldo, aplica `FLAG_SECURE` y la sesión se bloquea al pasar a estado `paused` o `hidden`. No existe límite de intentos ni temporizador de inactividad mientras la app permanece visible. No declarar confidencialidad integral verificada antes de ejecutar SEG-01–05. El software es académico y no está validado para datos clínicos reales.
@@ -441,6 +457,8 @@ flowchart TD
 - N = 16; E = 21; componente conectado P = 1.
 - V(G) = 21 − 16 + 2 = **7**.
 - Decisiones: 2, 4, 6, 9, 10 y 13; V(G) = 6 + 1 = **7**.
+
+Grafo renderizado: `docs/diagramas/08_mccabe_busqueda.svg` (fuente `.dot`; actividad UML en `05_actividad_busqueda.puml`).
 
 **Siete caminos independientes y casos de prueba:** usar repositorio controlado (doble de prueba) para definir coincidencias y verificar qué método recibe la consulta.
 
@@ -529,6 +547,8 @@ flowchart TD
 - V(G) = 29 − 20 + 2 = **11**.
 - Decisiones/bifurcaciones: 2, 4, 6, 8, 10, 11, 12, 14, 15 y 17; V(G) = 10 + 1 = **11**.
 
+Grafo renderizado: `docs/diagramas/09_mccabe_consulta.svg` (fuente `.dot`; actividad UML en `06_actividad_consulta.puml`).
+
 **Once caminos independientes:** para los casos no indicados usar paciente A existente, fecha de hoy, motivo `Motivo`, diagnóstico `Diagnóstico`, tratamiento `Tratamiento`, y repositorio que devuelve ID 1. Los casos de fecha inválida, paciente inexistente y textos que exceden los límites se prueban directamente en el servicio. Para CB-C11, simular específicamente `DatabaseException` con un doble de repositorio o una prueba de integración controlada.
 
 | Caso | Camino | Entrada / condición modificada | Resultado esperado |
@@ -573,7 +593,26 @@ Plantilla a completar por cada caso ejecutado:
 
 Si existe un defecto, registrar ID, requisito asociado, pasos de reproducción, resultado esperado/real, severidad, evidencia y estado de corrección. No confundir los riesgos identificados mediante revisión estática con defectos reproducidos.
 
-**Estado actual:** 30 casos funcionales/de acceso, 5 comprobaciones de seguridad, 4 escenarios de rendimiento y 18 casos de caminos base diseñados. Ninguna prueba funcional o estructural fue ejecutada en este informe. No hay resultados PASS/FAIL ni tiempos medidos; sí existen evidencias separadas de análisis estático y compilación release.
+### 8.1 Ejecución en dispositivo Android (9 de diciembre de 2026)
+
+Entorno: dispositivo Android físico, interfaz en español, sin tarjeta SIM; compilación **debug** del commit indicado con la corrección DEF-01 aplicada; base de datos nueva; datos ficticios del paciente A.
+
+| ID | Resultado observado | Estado | Evidencia |
+|---|---|---|---|
+| CN-24 | Primer acceso: contraseña de prueba de 9 caracteres y confirmación iguales; se abre el menú principal con las cuatro operaciones (RF1–RF4). Se usó una contraseña distinta de `Prueba123!`, dentro de la misma clase de equivalencia válida. | PASS | `01-acceso.png`, `02-despues-acceso.png`, `02-menu-principal.png` |
+| CN-18 | El selector de fecha de nacimiento muestra deshabilitados los días posteriores al 9/12/2026. | PASS | `03-fecha-dialogo.png`, `03-fecha-edicion.png` |
+| CN-01 | Registro de Ana Prueba, CI 1234567, nacimiento 01/01/2000, teléfono 70000001: se muestra «Paciente registrado correctamente.» | PASS | `03-registrar-paciente.png`, `03-registrar-paciente-completo.png`, `04-paciente-registrado.png` |
+| CN-08 | Búsqueda por CI `1234567`: se lista Ana Prueba, CI 1234567. | PASS | `05-buscar-paciente.png`, `05-busqueda-resultado.png` |
+| CN-14 (parcial) | Desde «Registrar consulta médica» se busca y selecciona a Ana Prueba; se abre el formulario con fecha de hoy y contadores 0/500 y 0/1000. No hay evidencia del guardado. | Pendiente | `06-registrar-consulta.png`, `06-seleccionar-paciente.png`, `06-consulta-formulario.png` |
+
+### 8.2 Defectos
+
+| ID | Requisito | Descripción | Reproducción | Severidad | Estado |
+|---|---|---|---|---|---|
+| DEF-01 | RNF1 (bloquea RF1–RF4) | En Android, la apertura de la base cifrada fallaba y la pantalla de acceso mostraba «No se pudo abrir el acceso seguro.». `onConfigure` ejecutaba `PRAGMA secure_delete = ON` con `execute`; ese PRAGMA devuelve una fila y el controlador de Android solo admite sentencias que devuelven filas mediante `query`/`rawQuery`. | Instalar build anterior, configurar contraseña. | Crítica | Corregido: se usa `rawQuery`. Verificado por la ejecución de 8.1. |
+| OBS-01 | RNF1 | `FLAG_SECURE` impedía obtener capturas de evidencia en la compilación de pruebas. | — | Observación | `MainActivity` aplica `FLAG_SECURE` solo si la app no es depurable; el APK release mantiene la protección. Verificar con SEG-04. |
+
+**Estado actual:** 30 casos funcionales/de acceso, 5 comprobaciones de seguridad, 4 escenarios de rendimiento y 18 casos de caminos base diseñados. Ejecutados en dispositivo: CN-01, CN-08, CN-18 y CN-24 (PASS). Ningún caso de caja blanca ni de rendimiento fue ejecutado; no hay tiempos medidos. Un defecto crítico (DEF-01) fue detectado y corregido.
 
 ## 9. Preparación de la presentación del software (30 %)
 
@@ -587,7 +626,7 @@ Si existe un defecto, registrar ID, requisito asociado, pasos de reproducción, 
 
 ## 10. Conclusiones y pendientes
 
-La revisión del commit `28f68ac` muestra implementaciones de RF1–RF4 y mecanismos orientados a RNF1/RNF2. La arquitectura permite seguir los requisitos hasta clases y métodos concretos. Tras las validaciones añadidas, los dos módulos exigidos tienen complejidad ciclomática 7 y 11 bajo la convención declarada. `flutter analyze` terminó sin problemas y el APK release fue generado correctamente; esto verifica análisis y compilación, no funcionamiento en dispositivo. Siguen pendientes la ejecución en Android, el cifrado efectivo observado, las pruebas funcionales/estructurales y la medición de RNF2.
+La revisión del código vigente (commit `446cbe6` con la corrección DEF-01) muestra implementaciones de RF1–RF4 y mecanismos orientados a RNF1/RNF2. La arquitectura permite seguir los requisitos hasta clases y métodos concretos. Tras las validaciones añadidas, los dos módulos exigidos tienen complejidad ciclomática 7 y 11 bajo la convención declarada. `flutter analyze` terminó sin problemas y el APK release fue generado correctamente; esto verifica análisis y compilación, no funcionamiento en dispositivo. La ejecución en un dispositivo Android físico confirmó el acceso, el registro y la búsqueda de pacientes, y permitió detectar y corregir el defecto DEF-01. Siguen pendientes el guardado de consultas y el historial en dispositivo, la observación del cifrado efectivo, las pruebas estructurales y la medición de RNF2.
 
 **Ponderación del docente:** 40 % trazabilidad desde requerimientos hasta clases; 30 % presentación del software; 30 % pruebas de caja negra y blanca, incluidas las pruebas de complejidad ciclomática sobre los dos módulos asignados.
 
@@ -606,7 +645,7 @@ La asignación de proyectos finales del 3 de diciembre establece los entregables
 
 ### 11.1 Preparación de ReqView
 
-Crear un proyecto de ReqView para el sistema de pacientes, con documentos o secciones para requerimientos funcionales/no funcionales, casos de uso, clases y casos de prueba. Conservar los identificadores originales RF1–RF4 y RNF1–RNF2 como identificadores visibles o referencias, sin inventar requisitos. Vincular cada requisito con los casos de uso que lo satisfacen, cada caso de uso con las clases correspondientes y los casos de prueba con los requisitos verificados. Generar las vistas o matrices de requisitos–casos de uso, casos de uso–clases, requisitos–clases y requisitos–pruebas. Verificar que no existan requisitos sin cobertura. La sección 5 es la base para cargar dichos enlaces, no un archivo nativo ReqView ya construido.
+Crear un proyecto de ReqView para el sistema de pacientes, con documentos o secciones para requerimientos funcionales/no funcionales, casos de uso, clases y casos de prueba. Conservar los identificadores originales RF1–RF4 y RNF1–RNF2 como identificadores visibles o referencias, sin inventar requisitos. Vincular cada requisito con los casos de uso que lo satisfacen, cada caso de uso con las clases correspondientes y los casos de prueba con los requisitos verificados. Generar las vistas o matrices de requisitos–casos de uso, casos de uso–clases, requisitos–clases y requisitos–pruebas. Verificar que no existan requisitos sin cobertura. La sección 5 y los CSV de `docs/trazabilidad/` son la base para cargar dichos enlaces (ReqView permite importar CSV); no constituyen un archivo nativo ReqView ya construido.
 
 ### 11.2 Registro individual de prueba según plantilla docente
 
@@ -627,12 +666,15 @@ Para convertir cada caso de las secciones 6 y 7 al formato de la plantilla del d
 
 ### 11.3 Lista de verificación para la defensa
 
-- [x] Código y versión identificados; repositorio sincronizado en `28f68ac`, sin datos médicos reales ni secretos detectados.
-- [x] APK release compilado y hash registrado.
-- [ ] APK instalado en Android y demostración funcional de RF1–RF4.
-- [ ] ReqView con enlaces, matrices exportadas y diagrama de casos de uso y clases concordantes con el código.
+- [x] Código y versión identificados; repositorio sincronizado, sin datos médicos reales ni secretos detectados.
+- [x] APK release compilado y hash registrado (el hash corresponde a `28f68ac`; recompilar tras DEF-01 y actualizar).
+- [x] Aplicación ejecutada en Android físico: acceso, RF1 y RF2 demostrados con evidencias.
+- [ ] Demostración en dispositivo de RF3 (guardado) y RF4.
+- [x] Matrices de trazabilidad exportadas (`docs/trazabilidad/`) y diagramas PlantUML de casos de uso y clases concordantes con el código (`docs/diagramas/`).
+- [ ] Proyecto nativo de ReqView con los enlaces cargados desde las matrices.
 - [ ] Documento de testing siguiendo la plantilla del docente, con casos ejecutados, resultados y evidencias reales.
-- [ ] Dos análisis de McCabe, cada uno con grafo, conteo de regiones, aristas y nodos, decisiones, caminos base y sus resultados de prueba.
+- [x] Dos análisis de McCabe con grafo renderizado, aristas y nodos, decisiones y caminos base.
+- [ ] Resultados de ejecución de los 18 caminos base.
 - [ ] Evidencias de confidencialidad y mediciones de rendimiento inferiores a 2 segundos, o reporte de incumplimientos.
 - [ ] Informe consolidado y material breve para presentar la aplicación.
 
@@ -646,3 +688,16 @@ La cantidad exacta mínima de pruebas de caja negra del proyecto final y el form
 - tallerdePruebasdeSoftwareenriquez.pdf.
 - Prueba-de-caja-blanca.pdf.
 - Plantilla de Documento de Testing_enriquez.docx (versión 0.1, 17/11/2026).
+
+## 12. Registro de cambios
+
+| Fecha | Commit / cambio | Tipo | Descripción |
+|---|---|---|---|
+| 08/12/2026 | `84c94af` | feat | Implementación inicial: RF1–RF4, acceso local y SQLite. |
+| 08/12/2026 | `28f68ac` | fix | Hash PBKDF2 con sal y migración, SQLCipher, `secure_delete`, bloqueo en segundo plano, `FLAG_SECURE`, validaciones y límites. |
+| 08/12/2026 | `c635dec`, `4309bbb` | docs / style | Primera versión de esta documentación. |
+| 08/12/2026 | `446cbe6` | fix | Registro de errores de acceso seguro en compilaciones debug. |
+| 09/12/2026 | `fix: open encrypted database on Android` | fix | DEF-01: `PRAGMA secure_delete` mediante `rawQuery`. `FLAG_SECURE` solo en compilaciones no depurables. |
+| 09/12/2026 | `docs: add UML diagrams, traceability matrices and device evidence` | docs | Diagramas PlantUML, grafos McCabe, seis matrices CSV, capturas de ejecución y actualización de este informe. |
+
+**Pendiente para la entrega:** recompilar el APK release tras DEF-01 y actualizar su hash; ejecutar CN-14 a CN-21 y SEG-01 a SEG-05 en el dispositivo; ejecutar los 18 caminos base; medir PERF-01 a PERF-04; cargar las matrices en ReqView y exportar desde allí.

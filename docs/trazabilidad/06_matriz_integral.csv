@@ -1,0 +1,7 @@
+﻿Requerimiento;Caso de uso;Clase;Método;Caso de prueba;Estado
+RF1;CU-01;PatientService;registerPatient;CN-01..07, CN-29;"Implementado; CN-01 PASS en dispositivo (09/12/2026); resto pendiente"
+RF2;CU-02;PatientService;searchPatients;CN-08..13, CB-B01..07;"Implementado; CN-08 PASS en dispositivo (09/12/2026); resto pendiente"
+RF3;CU-03;ConsultationService;registerConsultation;CN-14..18, CN-30, CB-C01..11;"Implementado; formulario verificado en dispositivo; guardado pendiente de evidencia"
+RF4;CU-04;ConsultationService;getPatientHistory;CN-19..21;"Implementado; pendiente de ejecución"
+RNF1;CU-00, CU-05;"AuthService; DatabaseService; MainActivity";configure, unlock, open, close, onCreate;CN-22..28, SEG-01..05;"Implementado; CN-24 PASS en dispositivo; SEG-01..05 pendientes"
+RNF2;CU-01..CU-04;"PatientService; ConsultationService; DatabaseService";searchPatients, registerConsultation, findByPatient;PERF-01..04;"Implementado (índices, Future); no medido"

@@ -1,0 +1,37 @@
+@startuml secuencia_consulta
+' RF3 — HomeScreen._search(consultation) -> ConsultationFormScreen._save() -> ConsultationService.registerConsultation()
+skinparam shadowing false
+actor "Operador" as OP
+participant "HomeScreen" as HS
+participant "PatientSearchScreen" as SS
+participant "ConsultationFormScreen" as CF
+participant "ConsultationService" as CS
+participant "PatientRepository" as PR
+participant "ConsultationRepository" as CR
+database "patients.db" as DB
+OP -> HS : Registrar consulta médica
+HS -> SS : push(purpose = consultation)
+ref over SS : Búsqueda de paciente (RF2)
+SS --> HS : Patient seleccionado
+HS -> CF : push(patient)
+OP -> CF : fecha, motivo, diagnóstico, tratamiento; Guardar
+CF -> CS : registerConsultation(...)
+CS -> PR : existsById(patientId)
+PR -> DB : SELECT id ... LIMIT 1
+PR --> CS : bool
+alt paciente inexistente / campo vacío / longitud / fecha inválida
+  CS --> CF : AppException(mensaje)
+  CF --> OP : SnackBar con mensaje
+else datos válidos
+  CS -> CR : insert(MedicalConsultation)
+  CR -> DB : INSERT INTO consultations
+  alt éxito
+    CR --> CS : id
+    CS --> CF : id
+    CF --> HS : pop(true)
+    HS --> OP : «Consulta registrada correctamente.»
+  else DatabaseException
+    CS --> CF : AppException(«No se pudo guardar la consulta.»)
+  end
+end
+@enduml

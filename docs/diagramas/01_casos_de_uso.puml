@@ -1,0 +1,24 @@
+@startuml casos_de_uso
+' Proyecto 10 — Sistema de Registro de Pacientes (derivado de RF1–RF4, RNF1 y del código en lib/)
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+actor "Operador autorizado" as OP
+rectangle "Sistema de registro de pacientes" {
+  usecase "CU-00 Acceder al sistema\n(RNF1)" as CU00
+  usecase "CU-01 Registrar paciente\n(RF1)" as CU01
+  usecase "CU-02 Buscar paciente\n(RF2)" as CU02
+  usecase "CU-03 Registrar consulta médica\n(RF3)" as CU03
+  usecase "CU-04 Consultar historial\n(RF4)" as CU04
+  usecase "CU-05 Cerrar o bloquear sesión\n(RNF1)" as CU05
+}
+OP --> CU00
+OP --> CU01
+OP --> CU02
+OP --> CU03
+OP --> CU04
+OP --> CU05
+CU03 ..> CU02 : <<include>>
+CU04 ..> CU02 : <<include>>
+note bottom of CU00 : Precondición de CU-01 a CU-05.\nUn único actor: la app no gestiona roles.
+@enduml
