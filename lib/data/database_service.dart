@@ -16,7 +16,7 @@ class DatabaseService {
       version: 1,
       onConfigure: (db) async {
         await db.execute('PRAGMA foreign_keys = ON');
-        await db.execute('PRAGMA secure_delete = ON');
+        await db.rawQuery('PRAGMA secure_delete = ON');
       },
       onCreate: (db, version) async {
         await db.execute('''CREATE TABLE patients (
